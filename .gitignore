@@ -7,3 +7,8 @@ __pycache__/
 *.aux
 *.log
 *.out
+.env
+.env.*
+data/
+results/raw/
+private/

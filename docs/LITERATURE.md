@@ -1,0 +1,61 @@
+# Literature map and reading sequence
+
+Initial reading queue, not a completed systematic review. Links identify starting sources; verify metadata, versions and theorem statements against originals before citation. Recent preprints are not established consensus. Record full-text inspection separately from abstract discovery.
+
+## Tier 1 — closest competing work (read before P1 implementation)
+
+| Source | Extract / novelty test |
+|---|---|
+| [Boost-S: Gradient Boosted Trees for Spatial Data](https://pmc.ncbi.nlm.nih.gov/articles/PMC9615557/) | Full coupled split evaluation; actual complexity and code; determine overlap with structured computation. |
+| [Saha, Basu & Datta, Random Forests for Spatially Dependent Data](https://arxiv.org/abs/2007.15421) | GLS splitting, covariance representations, efficient updates. |
+| [Rabinowicz & Rosset, Tree-Based Models for Correlated Data (2022)](https://www.jmlr.org/papers/v23/21-0885.html) | Coupled criteria, prediction and stopping; inspect low-rank/sparse methods. |
+| [Sigrist, Gaussian Process Boosting](https://arxiv.org/abs/2004.02653) | Structured covariance and scalable likelihood, distinctions from aggregate constraints. |
+| [Grubb & Bagnell, Generalized Boosting Algorithms for Convex Optimization](https://arxiv.org/abs/1105.2054) | General convex functional optimization and oracle assumptions. |
+| [Johnson & Zhang, Regularized Greedy Forest](https://arxiv.org/abs/1109.0887) | Corrective ensemble optimization and structural refinement. |
+| [XGBoost custom objectives](https://xgboost.readthedocs.io/en/latest/tutorials/advanced_custom_obj.html) | Separability assumptions and diagonal upper bounds. |
+| [Fercoq et al., Mind the Duality Gap (2015)](https://proceedings.mlr.press/v37/fercoq15.html) | Safe screening from dual regions; translate cautiously to split candidates. |
+| [Ndiaye et al., Gap Safe Screening (2017)](https://jmlr.csail.mit.edu/beta/papers/v18/16-577.html) | Dynamic certificates and gap-dependent screening. |
+| [Lin et al., GOSDT (2020)](https://proceedings.mlr.press/v119/lin20g.html) | Bounds and pruning in globally optimal trees; different certificate scope. |
+| [Optimal Sparse Regression Trees](https://pmc.ncbi.nlm.nih.gov/articles/PMC11034802/) | Strong regression-tree lower bounds; exact small-case benchmark. |
+| [Restricted Newton boosting (2026 preprint)](https://arxiv.org/abs/2605.00581) | Check current version, oracle edge assumptions and convergence; avoid redundant general theory. |
+| [Affine-invariant cubic Newton with weak learners (2026 preprint)](https://arxiv.org/abs/2610.33516) | Verify current version and geometric damping/weak-oracle analysis. |
+
+## Tier 2 — foundations, chronological route
+
+| Work | What to learn |
+|---|---|
+| Frank & Wolfe (1956), An Algorithm for Quadratic Programming | Linear minimization oracle; constrained gaps. |
+| Dantzig & Wolfe (1960), Decomposition Principle for Linear Programs | Pricing and restricted masters; convexification assumptions. |
+| Friedman & Stuetzle (1981), Projection Pursuit Regression | Adaptive functional component generation. |
+| Breiman et al. (1984), Classification and Regression Trees | Recursive partitioning and greedy approximation. |
+| Jones (1992), A Simple Lemma on Greedy Approximation in Hilbert Space | Approximation rates. |
+| [Xu (1992), Iterative Methods by Space Decomposition and Subspace Correction](https://doi.org/10.1137/1034116) | Subspace correction and stable decompositions. |
+| Barron (1993), Universal Approximation Bounds for Superpositions of a Sigmoidal Function | Greedy approximation and rates. |
+| Mallat & Zhang (1993), Matching Pursuits with Time-Frequency Dictionaries | Dictionary geometry. |
+| Tibshirani (1996), Regression Shrinkage and Selection via the Lasso | Sparse representation and regularization. |
+| Freund & Schapire (1997), A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting | Weak learning and additive models. |
+| Mason et al. (1999), Boosting Algorithms as Gradient Descent | Functional gradient interpretation. |
+| [Friedman et al. (2000), Additive Logistic Regression](https://doi.org/10.1214/aos/1016218223) | Newton-style boosting. |
+| [Friedman (2001), Greedy Function Approximation](https://doi.org/10.1214/aos/1013203451) | General gradient boosting. |
+| [Bühlmann & Yu (2003), Boosting With the L2 Loss](https://doi.org/10.1198/016214503000125) | Spectral dynamics and bias/variance. |
+| Efron et al. (2004), Least Angle Regression | Stagewise and LASSO paths. |
+| [Rosset et al. (2004), Boosting as a Regularized Path](https://www.jmlr.org/papers/v5/rosset04a.html) | Implicit regularization. |
+| [Zhang & Yu (2005), Boosting with Early Stopping](https://doi.org/10.1214/009053605000000255) | Optimization versus consistency. |
+| [Barron et al. (2008), Approximation and Learning by Greedy Algorithms](https://arxiv.org/abs/0803.1717) | Statistical approximation bounds. |
+| Shen & Li (2010), On the Dual Formulation of Boosting Algorithms | Column generation and totally corrective boosting. |
+| [Tibshirani (2015), A General Framework for Fast Stagewise Algorithms](https://www.jmlr.org/papers/v16/tibshirani15a.html) | General stagewise trajectories. |
+| [Locatello et al. (2017), Generalized Matching Pursuit and Frank-Wolfe](https://proceedings.mlr.press/v54/locatello17a.html) | Atomic geometry and convergence. |
+| [Locatello et al. (2018), On Matching Pursuit and Coordinate Descent](https://proceedings.mlr.press/v80/locatello18a.html) | Greedy oracle and accelerated methods. |
+| [Lu et al. (2020), Accelerating Gradient Boosting Machines](https://proceedings.mlr.press/v108/lu20a.html) | Inexact weak learner and acceleration. |
+| [Nutini et al. (2022), Let's Make Block Coordinate Descent Converge Faster](https://jmlr.org/papers/v23/18-045.html) | Variable blocks, greedy selection, active-set complexity, local superlinear results; direct P2 novelty threat. |
+
+## Tier 3 — extensions
+
+- P1: [XGBoost](https://arxiv.org/abs/1603.02754), [LightGBM](https://proceedings.neurips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html), [ExactBoost](https://proceedings.mlr.press/v151/csillag22a.html), [FairGBM](https://arxiv.org/abs/2209.07850); compare cost, nonseparable loss handling, and constraint semantics. Convex analysis: Rockafellar, Convex Analysis (1970); Boyd & Vandenberghe, Convex Optimization (2004); Sun & Tran-Dinh, Generalized Self-Concordant Functions (2019). Review Fenchel duality, conjugates, primal-dual gaps, numerical stability.
+- P2: [Nutini et al. (2015), Gauss-Southwell coordinate descent](https://proceedings.mlr.press/v37/nutini15.html); greedy vs random selection cost, adaptive blocks, fixed vs generated dictionary, Frank-Wolfe away steps and active-set identification.
+- P3: [Du et al., Adapting Auxiliary Losses Using Gradient Similarity](https://arxiv.org/abs/1812.02224); compare objective shaping vs proposal-only oracle; continuation, spectral filtering and early stopping; investigate projection invariance, weighted regression, statistical estimands and regularization paths. Read Raskutti, Wainwright & Yu (2014) on early stopping in kernel regression.
+- P4: [Gao et al. (2025), Gradient Methods with Online Scaling](https://proceedings.mlr.press/v291/gao25a.html), [Chu et al. (2025), Provable and Practical Online Learning Rate Adaptation with Hypergradient Descent](https://proceedings.mlr.press/v267/chu25a.html), [Optimal Robustness-Consistency Trade-offs for Learning-Augmented Online Algorithms (2020)](https://papers.neurips.cc/paper_files/paper/2020/hash/5bd844f11fa520d54fa5edec06ea2507-Abstract.html). Study regret, comparator cost, fallback and out-of-distribution robustness.
+
+## Search and review protocol
+
+Search Google Scholar, Semantic Scholar, arXiv, OpenReview, JMLR, PMLR, optimization journals and relevant software docs. Query synonyms: generalized least squares tree, structured Hessian, nonadditive objective, dual split bounds, dynamic screening, parametric tree optimization, greedy block selection, adaptive dictionary, subspace correction, atomic norm, oracle complexity. Follow backward and forward citations from nearest papers; search code and supplementary material; date and log queries, negative results and version IDs. Update searches at gates and before submission. A source note must include link, version/date, inspection level, exact theorem/algorithm location, assumptions, result, complexity, overlap, differences and unresolved questions. Never infer novelty from an unsuccessful keyword search. Track full-text review status rather than claiming every queued paper was read.

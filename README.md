@@ -1,13 +1,19 @@
 # Structured Functional Optimization for Machine Learning
 
-A long-term research program connecting optimization and machine learning in both directions. Gradient-boosted trees provide the initial mathematical and computational laboratory, rather than the ultimate boundary of the research.
+Research program, initialized 2026-12-02. Status: exploratory, not a claim of novelty or a software release.
 
-## Central research question
+**Mission:** jointly study objective geometry, functional representation, and the cost of discovering and refining that representation. Begin with gradient-boosted trees; generalize only when mathematically justified.
 
-How can the geometry of optimization objectives, the structure of learned functions, and the computational process of discovering those functions be designed jointly to produce more capable, efficient, and mathematically principled learning algorithms?
+- [Roadmap and decision gates](docs/ROADMAP.md)
+- [Literature and reading sequence](docs/LITERATURE.md)
+- [Mathematical framework](docs/MATHEMATICS.md)
+- [Experimental protocol](docs/EXPERIMENTS.md)
+- [Research workflow](CONTRIBUTING.md)
+- [Human/AI research rules](AGENTS.md)
+- [Claims registry](research/CLAIMS.md)
+- [Decision log](research/DECISIONS.md)
+- [Prioritized backlog](research/BACKLOG.md)
 
-## Scope
+P1: certified structured weak-learner construction (active). P2: adaptive functional subspaces (conditional). P3: objective-induced representation geometry (parallel, exploratory). P4: learning to allocate optimization effort (conditional). No commitment to a fixed number of papers.
 
-The initial focus is structured optimization for gradient-boosted trees. The longer-term scope includes functional optimization, learning geometry, adaptive algorithms, and machine learning for optimization. Research documentation will use Markdown and LaTeX, with Python as the primary programming language.
-
-The licensing decision remains open.
+Public-repository policy: do not upload private drafts, data, or unpublished detailed derivations without owner approval. Licensing and authorship are undecided. This starter contains planning documents only.

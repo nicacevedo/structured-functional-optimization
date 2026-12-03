@@ -1,0 +1,61 @@
+# Research roadmap
+
+## Long-term target
+
+Build a theory and algorithms for optimizing over adaptively generated functional spaces, where the objective, the attainable directions, and the cost of discovering those directions are jointly considered. Separate approximation, optimization, computation and generalization. A useful result must change understanding or practice, not merely combine familiar tools.
+
+## P0 — Foundations and adversarial literature review (active)
+
+Reconstruct gradient/Newton boosting, atomic optimization, subspace correction, coupled trees, dual screening, and statistical regularization. Produce theorem-to-theorem and algorithm-to-algorithm comparisons with closest work; record assumptions, guarantees, complexity, implementations, and remaining gaps. Reproduce minimal reference algorithms. Review references backward and forward, search alternate terminology, and update before claims are made.
+
+Gate G0: identify a precise obstruction not already resolved by closest work, and a credible test that could falsify the proposed advance. Otherwise narrow or terminate P1; do not start production engineering.
+
+## P1 — Certified structured weak-learner construction (active; highest priority)
+
+Question: can globally coupled objectives be handled in tree construction with exact or tolerance-certified candidate selection and useful computational cost?
+
+Start with convex objectives F(f)=sum_i loss_i(f_i)+h(A^T f-b), fixed A, small coupling dimension q. Quadratic diagonal-plus-low-rank curvature first; nonsmooth and nonlinear composite objectives later. Distinguish exact local quadratic gains, true objective gains, and global ensemble optimality.
+
+1. Derive dense reference restricted solve; compare with Boost-S, correlated trees and GPBoost. Establish diagonal and zero-coupling limits.
+2. Analyze aggregate statistics and Schur-complement/Woodbury updates; include global invalidation of cached split scores, leaf regularization, singularity, memory and finite precision. Compare with equally optimized dense and low-rank alternatives.
+3. Form primal/dual gain intervals under explicit feasibility, attainment and duality conditions. Certify only within enumerated candidates. Study screening tightness, worst cases and approximate dual errors.
+4. Prototype exact exhaustive threshold search, then histogram acceleration; benchmark before modifying production libraries.
+5. Extend to nonlinear losses only where sufficient statistics or rigorous evaluation bounds exist; test exact scalar solvers and ordinary line search first.
+6. Establish outer convergence only under explicit oracle quality conditions; do not assume greedy trees meet them. Examine predictive risk and behavioral diagnostics independently.
+
+Gate G1: rigorous correctness plus differentiating complexity or screening result, reproducible meaningful advantage over strong baselines in declared regimes, or a valuable impossibility result. If low-rank methods are known or overhead dominates, redirect to characterization or abandon. Paper candidate only after gate.
+
+## P2 — Adaptive functional subspace optimization (conditional)
+
+Question: when should an ensemble generate a new tree, refine a current tree, revisit earlier leaves, or jointly correct weights? Read subspace correction, variable-block coordinate descent, fully corrective matching pursuit and RGF before proposing algorithms.
+
+- Define action family and comparable costs (time, memory, model budget). Separate coefficient corrections from representation expansion and account for rank redundancy.
+- Establish reference policies: fixed tree depth, fixed learning rate, periodic correction, greedy block selection, fully corrective selection, cost-normalized greedy heuristic.
+- For quadratics, analyze realized projection quality and cumulative contraction; seek guarantees for affordable adaptive actions, not generic projection identities.
+- For smooth convex objectives, use sufficient decrease and certified oracle quality; investigate active-space identification and conditional superlinear convergence. Include counterexamples where bounded subspaces cannot attain it.
+- Add finite-budget complexity and validation behavior; consider atom-norm constraints for meaningful stopping gaps.
+
+Gate G2: a nontrivial theorem or computationally significant mechanism beyond existing corrective and greedy block algorithms; improvement must survive matched time and model capacity. If no, retain insights and stop.
+
+## P3 — Objective-induced functional geometry (parallel, low initial cost)
+
+Question: which objective modifications change preferred model structures, which change coefficients only, and which influence approximate search paths?
+
+- Formalize value functions over families of admissible subspaces with explicit complexity, intercept and coefficient constraints. Characterize exact and approximate order invariance; seek necessary as well as sufficient conditions and counterexamples.
+- Separate loss Hessian conditioning from learner-relative conditioning. Distinguish fixed linear smoother from adaptive discontinuous tree oracle.
+- Evaluate auxiliary objectives as proposal mechanisms, accepting steps using a fixed primary objective. Include a primary oracle fallback; an exact best oracle cannot be beaten within its candidate set.
+- Test initialization, gradient scaling, step lengths, diagonal majorizers, exact correction, fixed target vs changed estimand. Study regularization and generalization without claiming one implies the other.
+
+Gate G3: a characterization with useful breadth or a reproducible mechanism that improves primary-objective computation beyond tuning; do not publish elementary special cases as broad discoveries.
+
+## P4 — Learning to allocate optimization effort (conditional)
+
+Question: can learned policies select promising operations, accuracy levels or candidate order while retaining deterministic acceptance and fallback guarantees?
+
+Begin only after P1/P2 yield measurable operations and reliable certificates. Formulate state, action, cost and baseline. Compare simple rules, online learning, bandits and learned policies; train on disjoint task families. Evaluate out-of-distribution failure, overhead and robustness. Never allow a learned prediction alone to prune a candidate claimed safely eliminated. Seek consistency/robustness or regret guarantees relative to a declared comparator and budget.
+
+Gate G4: net gain after inference/training overhead, robust fallback, and a theorem or credible new mechanism beyond online scaling and solver configuration.
+
+## Sequencing and portfolio management
+
+P0 -> P1 -> P2 -> P4 is the critical path; P3 can run in parallel using cheap theory and controlled tests. At every gate record proceed/pivot/park/stop, evidence, uncertainty, and next smallest discriminating task. No calendar deadlines or publication venue commitments until scope and resources are agreed. Broader model families enter only after a transfer example exposes a real unresolved problem.

@@ -1,0 +1,16 @@
+# Experimental protocol
+
+## Phase A — reference correctness
+Use deterministic tiny synthetic data; enumerate thresholds and feasible partitions; dense restricted solve as oracle. Test zero coupling, rank deficiency, duplicated features, ties, small leaves, ill-conditioning, strong coupling, missing values (once supported), and changing leaf regularization. Compare gain and chosen partition; document tie policy. Validate gradients by finite differences and Hessian-vector products. Verify every candidate bound and never screen a better candidate. Proposed initial float64 tolerance: scaled 1e-9 on well-conditioned cases; analyze separately when ill-conditioned, not a blanket guarantee.
+
+## Phase B — computational regimes
+Vary n, p, number of bins, leaves, coupling rank q (0,1,2,5,10,20), coupling strength, alignment with tree subspaces, feature correlation, sparsity, noise. Benchmark dense reference, optimized structured solver, diagonal approximation, valid diagonal majorizer, conventional tree plus exact leaf refresh, and closest reproducible correlated-tree methods. Use identical objectives, initialization, regularizers, candidate sets and stopping targets. Measure wall-clock including histogram construction, screening, cache invalidation, data movement and residual updates; memory, numerical errors, candidate counts, exact evaluations, objective gaps and failures. Compare equal-compute and equal-accuracy frontiers. Include cases where methods lose.
+
+## Phase C — learning value
+Use public licensed datasets with reproducible splits and synthetic data with known structure. Begin with regression, then classification/nonlinear loss only if justified. Compare predictive risk, constraint violation, model size, runtime and uncertainty independently. Tune baselines under matched search budgets; use validation for tuning and locked test sets for final reporting. No target leakage; labels may define training penalties but must not be required at inference. Use paired seeds/splits, report uncertainty and individual runs. For time-dependent data use forward splits. Do not upload restricted data.
+
+## Phase D — penalty dynamics / adaptive operations
+Control for objective scaling, starting predictions, learning rate, update norms and shrinkage. Compare algorithms on the same primary objective before claiming acceleration. For changed objectives report separate risks and estimands. Compare fixed and adaptive complexity at matched time and leaves; track action costs, projection quality and correction overhead. Learned allocation must include training/inference cost, held-out task families and deterministic fallback.
+
+## Run manifest
+Record run ID, hypothesis/issue ID, commit SHA, config, dataset source/version/hash, split hash, seed, dependency lock, hardware/threads, solver tolerances, time and memory measurement method, raw metrics and failures. Save raw results immutably; plots generated from scripts. Never silently drop failures. Pilot thresholds are exploratory; preregister confirmatory endpoints, sample sizes, and minimum practically meaningful effects before looking at held-out results. No empirical claim in this repository is established at initialization.
