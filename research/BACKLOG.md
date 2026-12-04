@@ -38,3 +38,5 @@ First gate remains G0; sanity checks do not close it. No new GitHub issue or man
 - R09d: larger fixed hierarchies, branch-and-bound or stronger conditional dual bounds, direct strong baselines, measure time-to-gap and worst-case failures, numerical certificate policy. Include coupling alignment and counterexample. Only then learned/dynamic hierarchies and actual statistical tasks.
 - R09e: independently review complexity reduction and budget augmentation, compare existing convexification, mixtures, corrective ensembles; seek nontrivial conditional gap/error guarantees rather than classical proof restatement.
 - R08/P3 parallel unchanged, P4 conditional. See [decision evidence](notes/2026-12-03-reassessment.md).
+
+R09c refinement: prove/check the perspective equivalence, compare strong perspective and rank-one relaxations on matched hierarchy problems, and use exact/near-aligned regimes as cheap baseline. No generic novelty for Lagrangian DP or branch-and-bound. See [audit](theory/PERSPECTIVE_EQUIVALENCE.md).

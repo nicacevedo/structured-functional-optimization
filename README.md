@@ -31,3 +31,5 @@ The program now includes exploratory derivations and synthetic checks, not only 
 ## Reassessment — 2026-12-03
 
 [Evidence and revised priorities](research/notes/2026-12-03-reassessment.md) include 78 paired synthetic split searches and a 240-instance fixed-hierarchy experiment. Cheap dual screening prunes many exact evaluations but shows little end-to-end speed advantage against the stronger vectorized baseline; park as a standalone direction. [Regularized split derivation](research/theory/REGULARIZED_SPLIT_DUAL.md), [budgeted hierarchy dual theory](research/theory/BUDGETED_HIERARCHY_DUAL.md), [split pilot](experiments/split_dual_pilot.py), [contrast pilot](experiments/contrast_pilot.py), [hierarchy pilot](experiments/hierarchy_dual_pilot.py). The current lead is certified budgeted representation construction with explicit counterexamples, not a novelty or publication claim. G0/G1 remain open.
+
+Further [perspective-equivalence audit](research/theory/PERSPECTIVE_EQUIVALENCE.md): the hierarchy dual bound is a standard-type perspective relaxation with an ideal support polytope. Stronger existing convexification baselines are mandatory before novelty claims.

@@ -43,3 +43,7 @@ No new verified research-level contribution claimed. C09/C10 checks are syntheti
 | C25 | Certified budgeted representation selection scales and yields meaningful improvements beyond strong existing methods | Open | larger tests, branch-and-bound, competitor audit; no timing in pilot C |
 
 C12 remains open specifically for untested dynamic group/stale bounds, but cheap one-pass screening deprioritized. See [reassessment](notes/2026-12-03-reassessment.md). No established original publication-level contribution.
+
+## Additional audit
+
+C26 — The hierarchy dual bound is exactly the diagonal perspective relaxation over the convex hull of feasible supports. **Derived classical equivalence**, not novelty; see [proof](theory/PERSPECTIVE_EQUIVALENCE.md). C27 — Exact target-aligned rank-one case preserves additive DP ranking; a spectral perturbation condition supplies a gain ratio in the near-aligned case. **Derived special case**, no empirical validation in this increment. The universal-tightness refutation C22 stands.
