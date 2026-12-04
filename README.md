@@ -39,3 +39,6 @@ Further [perspective-equivalence audit](research/theory/PERSPECTIVE_EQUIVALENCE.
 
 ## Learnable geometry — 2026-12-04
 [Population theory](research/theory/LEARNABLE_MOMENT_GEOMETRY.md) and [reassessment](research/notes/2026-12-04-learnable-geometry.md): G_C<=G<=J separates admissible model capture, intrinsic predictability and observed geometry. Optimizing unrestricted observations then regressing may fail population moments even with infinite data; direct constrained fitting remains a strong baseline. 3600 finite-cell trials, 600 multivariate identity checks, and 400 shared-partition trials. New conditional focus: reusable representations for families of requirements, with charged complexity, information limits and independent audit. No paper-level novelty or performance superiority established.
+
+## Task families and certifiability — 2026-12-04
+[Theory](research/theory/TASK_FAMILIES_AND_CERTIFIABILITY.md) and [evidence](research/notes/2026-12-04-task-family-certification.md): exact task-average nested gain via small matrix; stronger direct and pooled partition baselines, 200 synthetic training instances; collision lower bound on honest relative capture and standard quadratic-functional upper estimator. Distinguish learning from certifying. Shared structures alone not a contribution; no measured speed advantage or original breakthrough.

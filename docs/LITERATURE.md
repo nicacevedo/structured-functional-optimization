@@ -75,3 +75,6 @@ See the [perspective equivalence audit](../research/theory/PERSPECTIVE_EQUIVALEN
 
 ## Learnable moment geometry (2026-12-04)
 [Review](../research/notes/2026-12-04-learnable-geometry.md): RieszNet/ForestRiesz, constrained learning reductions and near-PACC, omnipredictors, constrained tree postprocessing (Fitzsimons et al. 2019), outcome-calibrated regression, multivariate regression trees and Mahalanobis criteria, reduced-rank regression, statistical inverse problems, conditional covariance estimation and weak identification. These are direct novelty threats. No claim of a complete full-text audit.
+
+## Task-family / certification literature
+[New review](../research/notes/2026-12-04-task-family-certification.md): multitask transfer, random output projection boosting, constrained omniprediction, constrained widths, collision testing, quadratic-functionals and distribution-free regression inference. Closest work rules out generic novelty of sharing or U-statistics; targeted search, not full audit.

@@ -25,3 +25,6 @@ See [structured split search](../research/theory/STRUCTURED_SPLIT_SEARCH.md) for
 
 ### Population information and representation
 [Learnable moment geometry](../research/theory/LEARNABLE_MOMENT_GEOMETRY.md): r=E[psi|X], G=E[rr^T], J=E[psi psi^T], G_C=T P_C T*. Exact minimum norm correction cost, ambient-vs-deployable multiplier discrepancy, normalized information/capture ratios, partition scatter identity, independent response matrix audit, two-point weak-signal lower bound. Classical ingredients; previous empirical geometry remains valid for empirical optimization. Do not mistake regression to an ambient optimum for population constrained fitting. Bounds require explicit rank and sampling assumptions.
+
+### Task families and certifiability
+[Technical note](../research/theory/TASK_FAMILIES_AND_CERTIFIABILITY.md): exact nested rank-one task gain, average via small moment matrix, affine task heads, simple sphere-average/worst-case bound; collision mixture lower bound for honest relative capture, projection U-statistic upper confidence under known finite feature law. Classical ingredients; no original general inference or adaptive-tree theorem claimed.
