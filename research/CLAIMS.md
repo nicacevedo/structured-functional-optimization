@@ -47,3 +47,14 @@ C12 remains open specifically for untested dynamic group/stale bounds, but cheap
 ## Additional audit
 
 C26 — The hierarchy dual bound is exactly the diagonal perspective relaxation over the convex hull of feasible supports. **Derived classical equivalence**, not novelty; see [proof](theory/PERSPECTIVE_EQUIVALENCE.md). C27 — Exact target-aligned rank-one case preserves additive DP ranking; a spectral perturbation condition supplies a gain ratio in the near-aligned case. **Derived special case**, no empirical validation in this increment. The universal-tightness refutation C22 stands.
+
+## Stable approximation additions — 2026-12-03
+|ID|Statement|Status/evidence|
+|---|---|---|
+|C28|Full-optimum target projection/refit is a stronger separable baseline than original gradient-only scoring|Tested on previous 240 synthetic problems; 189 exact recoveries; no runtime comparison|
+|C29|For quadratic base and convex aggregate, same-moment excess equals half squared distance to full optimum; stable coarse right inverse gives beta^-2 bicriteria bound|Derived classical projection/Fortin consequence; independent proof review pending|
+|C30|Low rank implies inexpensive stable coarse representation|Refuted: diffuse rank-one coordinate beta²=m/n, uniform bound may require near full budget|
+|C31|Fixed trace-based coarse augmentation improves general same-budget soft selection|Negative pilot: strict wins 20/360 vs full-optimum target/refit; not universal refutation|
+|C32|Adaptive repair can restore feasibility and improve fixed-hierarchy hard moment selection at same total budget|Exploratory tested, 300/300 feasible, 254/300 optimal, 97/300 1% numerical certificate; same instances used for refinement, no general guarantee|
+|C33|Statistically learnable cheap stable correction spaces give differentiated near-best adaptive learning algorithms|Open; direct constrained DP, Fortin, design and statistical prior art required|
+See [theory](theory/STABLE_MOMENT_APPROXIMATION.md) and [pilot record](notes/2026-12-03-stable-representation.md). No new proof independently reviewed, no confirmatory benchmark or novelty established.

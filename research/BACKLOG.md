@@ -40,3 +40,6 @@ First gate remains G0; sanity checks do not close it. No new GitHub issue or man
 - R08/P3 parallel unchanged, P4 conditional. See [decision evidence](notes/2026-12-03-reassessment.md).
 
 R09c refinement: prove/check the perspective equivalence, compare strong perspective and rank-one relaxations on matched hierarchy problems, and use exact/near-aligned regimes as cheap baseline. No generic novelty for Lagrangian DP or branch-and-bound. See [audit](theory/PERSPECTIVE_EQUIVALENCE.md).
+
+### R09f — stable constraint-preserving representation (next discriminating task)
+Read Fortin/supremizer/design and constrained omnipredictor theory in depth. Compare exact localized mandatory-support DP, strong direct constrained DP / perspective and rank-one methods, target projection/refit, adaptive trace and E/c-optimal selection at same charged budget. Work-to-certificate and nontrivial hard/near-hard instances; test diffuse failure, representation cost, held-out data and admissible correction functions. No speed claim yet. Do not overfit favorable synthetic localized cases. [Theory](theory/STABLE_MOMENT_APPROXIMATION.md), [experiments](notes/2026-12-03-stable-representation.md). Stop if existing methods cover the useful regimes or learned correction cost dominates. P3 population representers is a possible parallel theory, not assumed feasible.
