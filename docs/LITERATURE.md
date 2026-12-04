@@ -72,3 +72,6 @@ See the [perspective equivalence audit](../research/theory/PERSPECTIVE_EQUIVALEN
 
 ## Stable constrained approximation: additional nearest sources
 [Targeted review](../research/notes/2026-12-03-stable-representation.md) covers Fortin operators, inf-sup stability, supremizer enrichment, conservative model reduction, deflation, variable projection, tree projection, E/c-optimal experimental design, Riesz representers and constrained omnipredictors. These directly threaten novelty of generic stable repairs. Read actual theorem assumptions before pursuing new claims; not a completed full-text audit.
+
+## Learnable moment geometry (2026-12-04)
+[Review](../research/notes/2026-12-04-learnable-geometry.md): RieszNet/ForestRiesz, constrained learning reductions and near-PACC, omnipredictors, constrained tree postprocessing (Fitzsimons et al. 2019), outcome-calibrated regression, multivariate regression trees and Mahalanobis criteria, reduced-rank regression, statistical inverse problems, conditional covariance estimation and weak identification. These are direct novelty threats. No claim of a complete full-text audit.

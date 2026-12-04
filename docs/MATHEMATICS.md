@@ -22,3 +22,6 @@ See [structured split search](../research/theory/STRUCTURED_SPLIT_SEARCH.md) for
 
 ### Stable moment approximation
 [Theory](../research/theory/STABLE_MOMENT_APPROXIMATION.md): F(x)=||x-y||²/2+h(A^T x) with orthonormal A, convex aggregate; full optimum via q-dimensional problem. Exact same-moment excess equals half squared distance; best diagonal approximation supplies lower bound. For charged coarse C with beta²=lambda_min(A^T P_C A)>0, moment correction yields bicriteria error <=beta^-2 best error at smaller budget. Sharp repair operator bound, diffuse rank-one obstruction, soft/hard restricted error formulas, statistical caveats. Classical constrained approximation ingredients; no new general theory claim.
+
+### Population information and representation
+[Learnable moment geometry](../research/theory/LEARNABLE_MOMENT_GEOMETRY.md): r=E[psi|X], G=E[rr^T], J=E[psi psi^T], G_C=T P_C T*. Exact minimum norm correction cost, ambient-vs-deployable multiplier discrepancy, normalized information/capture ratios, partition scatter identity, independent response matrix audit, two-point weak-signal lower bound. Classical ingredients; previous empirical geometry remains valid for empirical optimization. Do not mistake regression to an ambient optimum for population constrained fitting. Bounds require explicit rank and sampling assumptions.

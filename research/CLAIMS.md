@@ -58,3 +58,14 @@ C26 — The hierarchy dual bound is exactly the diagonal perspective relaxation 
 |C32|Adaptive repair can restore feasibility and improve fixed-hierarchy hard moment selection at same total budget|Exploratory tested, 300/300 feasible, 254/300 optimal, 97/300 1% numerical certificate; same instances used for refinement, no general guarantee|
 |C33|Statistically learnable cheap stable correction spaces give differentiated near-best adaptive learning algorithms|Open; direct constrained DP, Fortin, design and statistical prior art required|
 See [theory](theory/STABLE_MOMENT_APPROXIMATION.md) and [pilot record](notes/2026-12-03-stable-representation.md). No new proof independently reviewed, no confirmatory benchmark or novelty established.
+
+## Learnable geometry additions — 2026-12-04
+|ID|Statement|Status/evidence|
+|---|---|---|
+|C34|Optimize unrestricted observations then condition on X always solves population aggregate-constrained regression|Refuted; analytic conditional-variance discrepancy; 3600 synthetic trials|
+|C35|G_C<=G<=J decomposes correction difficulty into information and representation; normalized worst-case ratios are inverse minimum eigenvalues|Derived classical projection/design consequence; independent review pending|
+|C36|A simple known moment representer ensures low statistical sample cost|Refuted by Gaussian two-point submodel; derived lower bound, not general minimax result|
+|C37|Independent response-matrix bounds give uniform feasibility error control for frozen base and basis|Derived with explicit bounded iid assumptions; no Gaussian pilot certification|
+|C38|Estimated geometry normalization improves reusable small representation across tasks|Conditional hypothesis; 400 synthetic partition trials show weak signal instability and signal tradeoff; no downstream risk or compute comparison|
+|C39|Separate estimation of every moment direction is necessary for one fixed task|Refuted in full-space fixed multiplier case: tilted response regression is established baseline|
+[Theory](theory/LEARNABLE_MOMENT_GEOMETRY.md), [evidence](notes/2026-12-04-learnable-geometry.md). No publication-level originality asserted.
