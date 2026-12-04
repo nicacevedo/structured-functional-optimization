@@ -27,3 +27,7 @@ Public-repository policy: do not upload private drafts, data, or unpublished det
 - [Synthetic verification record](research/notes/2026-12-03-verification.md) and [reproducible script](experiments/verify_structured.py)
 
 The program now includes exploratory derivations and synthetic checks, not only planning documents. P1 remains immediate; near-best adaptive representation and operator-adapted geometry strengthen P2 as the long-term theoretical focus. G0 and G1 remain open. The owner authorized public release of this research update on 2026-12-03; raw private attachments and data are not included. No license, authorship or visibility changes.
+
+## Reassessment — 2026-12-03
+
+[Evidence and revised priorities](research/notes/2026-12-03-reassessment.md) include 78 paired synthetic split searches and a 240-instance fixed-hierarchy experiment. Cheap dual screening prunes many exact evaluations but shows little end-to-end speed advantage against the stronger vectorized baseline; park as a standalone direction. [Regularized split derivation](research/theory/REGULARIZED_SPLIT_DUAL.md), [budgeted hierarchy dual theory](research/theory/BUDGETED_HIERARCHY_DUAL.md), [split pilot](experiments/split_dual_pilot.py), [contrast pilot](experiments/contrast_pilot.py), [hierarchy pilot](experiments/hierarchy_dual_pilot.py). The current lead is certified budgeted representation construction with explicit counterexamples, not a novelty or publication claim. G0/G1 remain open.

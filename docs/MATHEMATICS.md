@@ -15,3 +15,7 @@ Proof workflow: define objects and units; state theorem with all quantifiers; in
 ## 2026-12-03 technical notes
 
 See [structured split search](../research/theory/STRUCTURED_SPLIT_SEARCH.md) for exact rank-q gains, dynamic state updates, group/stale gain bounds, dual screening, spectral oracle quality and a counterexample to diminishing returns. See [objective and representation](../research/theory/OBJECTIVE_AND_REPRESENTATION.md) for rank-one covariance invariance, surrogate estimand, smoother-relative conditioning, subspace contraction, curvature-ranking reversal and auxiliary proposals. These are derived notes with stated assumptions and no independent novelty or proof review; do not treat as production numerical guarantees.
+
+## New restricted quadratic derivations
+
+[Regularized split dual](../research/theory/REGULARIZED_SPLIT_DUAL.md) accounts for changing per-leaf L2 penalties and gives exact upper-bound minus dual correction; [budgeted hierarchy dual](../research/theory/BUDGETED_HIERARCHY_DUAL.md) gives global support-family upper bound with exact additive DP, explicit relaxation gap counterexample, NP-hardness reduction and conditional budget augmentation by Caratheodory. These are internally derived, not independent novelty findings. Distinguish global certificate over fixed hierarchy from arbitrary tree ensemble, gain from error ratios, exact arithmetic from numerical tolerance.

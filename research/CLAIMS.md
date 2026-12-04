@@ -29,3 +29,17 @@ No new theorem or benchmark is claimed as established here. Add evidence paths a
 | C18 | Exact local split choice guarantees good budgeted tree structure | Refuted in general | XOR zero first-split gain; literature on greedy discovery limitations |
 
 No new verified research-level contribution claimed. C09/C10 checks are synthetic, not proof or runtime superiority. C13 previous numerical checks not rerun in this update.
+
+## Reassessment additions — 2026-12-03
+
+| ID | Statement | Status | Evidence |
+|---|---|---|---|
+| C19 | Regularized candidate exact gain = current-dual upper bound minus nonnegative quadratic correction | Derived; selected gains checked | [proof](theory/REGULARIZED_SPLIT_DUAL.md), 54 pairs |
+| C20 | Cheap dual screen yields large end-to-end improvement over vectorized exact gains | Negative pilot evidence, not universal refutation | 78 pairs; stronger pilot 0.996–1.090x total |
+| C21 | Fixed-hierarchy rank-one budget problem admits global gain upper bound via separable DP at each dual query | Derived; small synthetic check | [theory](theory/BUDGETED_HIERARCHY_DUAL.md), 240 instances |
+| C22 | Dual bound universally relatively tight or exact | Refuted | two-choice rank-one example; ratio 1+c² |
+| C23 | Exact budgeted refinement NP-hard even with rank-one PSD coupling on fixed skeleton | Derived reduction; prior-art overlap likely | cardinality subset-sum; independent review needed |
+| C24 | At most q+1 active k-budget models can be combined to match or beat best single k-budget model under stated quadratic assumptions | Derived classical convexification consequence; novelty unassessed | Caratheodory/Danskin proof; resource augmentation not same budget |
+| C25 | Certified budgeted representation selection scales and yields meaningful improvements beyond strong existing methods | Open | larger tests, branch-and-bound, competitor audit; no timing in pilot C |
+
+C12 remains open specifically for untested dynamic group/stale bounds, but cheap one-pass screening deprioritized. See [reassessment](notes/2026-12-03-reassessment.md). No established original publication-level contribution.

@@ -30,3 +30,11 @@ Priority labels P0/P1/P2/P3 here denote urgency, not project numbers. Convert to
 | R10 | Deferred | Learned effort allocation only after meaningful bottleneck and certificates |
 
 First gate remains G0; sanity checks do not close it. No new GitHub issue or manuscript required before evidence warrants it.
+
+## Reassessment execution order — 2026-12-03
+
+- R04a: derived regularized exact gain and dual bounds; test rounding/degeneracy before production use. R05a/R06 simple screening: negative pilot evidence, PARK as standalone; group/stale and nonlinear screening remain untested, activate only if profiled bottleneck.
+- R09c (immediate P1/P2): audit budgeted hierarchy DP, fair optimal trees, sparse quadratic rank-one convexification and tree projection; compare candidate objective, exact oracle and work guarantees. Pilot C complete; G0 remains open.
+- R09d: larger fixed hierarchies, branch-and-bound or stronger conditional dual bounds, direct strong baselines, measure time-to-gap and worst-case failures, numerical certificate policy. Include coupling alignment and counterexample. Only then learned/dynamic hierarchies and actual statistical tasks.
+- R09e: independently review complexity reduction and budget augmentation, compare existing convexification, mixtures, corrective ensembles; seek nontrivial conditional gap/error guarantees rather than classical proof restatement.
+- R08/P3 parallel unchanged, P4 conditional. See [decision evidence](notes/2026-12-03-reassessment.md).
