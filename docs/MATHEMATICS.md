@@ -11,3 +11,7 @@ P2: for strictly convex quadratic objectives and exact unregularized subspace co
 P3: define optimized value per model subspace under each objective. Study order preservation, approximation, coefficient restrictions, and counterexamples; do not assume invariance from low rank alone. Distinguish training loss modifications from optimization metrics that preserve the objective, and both from population estimands.
 
 Proof workflow: define objects and units; state theorem with all quantifiers; independently derive proof; check degenerate and adversarial cases; identify prior result and exact difference; verify with small numerical checks; get independent human review before labeling a theorem established. Numerical checks are not proofs. Local bounds do not automatically imply global results. A nonsmooth composite may be nonconvex; an infimum of affine functions in penalty strength is concave, not convex.
+
+## 2026-12-03 technical notes
+
+See [structured split search](../research/theory/STRUCTURED_SPLIT_SEARCH.md) for exact rank-q gains, dynamic state updates, group/stale gain bounds, dual screening, spectral oracle quality and a counterexample to diminishing returns. See [objective and representation](../research/theory/OBJECTIVE_AND_REPRESENTATION.md) for rank-one covariance invariance, surrogate estimand, smoother-relative conditioning, subspace contraction, curvature-ranking reversal and auxiliary proposals. These are derived notes with stated assumptions and no independent novelty or proof review; do not treat as production numerical guarantees.

@@ -59,3 +59,15 @@ Gate G4: net gain after inference/training overhead, robust fallback, and a theo
 ## Sequencing and portfolio management
 
 P0 -> P1 -> P2 -> P4 is the critical path; P3 can run in parallel using cheap theory and controlled tests. At every gate record proceed/pivot/park/stop, evidence, uncertainty, and next smallest discriminating task. No calendar deadlines or publication venue commitments until scope and resources are agreed. Broader model families enter only after a transfer example exposes a real unresolved problem.
+
+## 2026-12-03 refinement — adaptive functional optimization
+
+Read the [cross-disciplinary review](literature/CROSS_DISCIPLINARY_REVIEW.md) and [closest-work audit](../research/notes/2026-12-03-closest-work.md). Priorities are refined, not expanded into mandatory papers.
+
+P1 (immediate): fixed quadratic dynamic candidate state, exact gain, group/stale-score bounds, adaptive accuracy, and full end-to-end costs. R01 nearest-work comparison remains open. Compare a highly optimized vectorized exhaustive evaluator before claiming any speed benefit; check candidate construction, global score invalidation, memory, ties, finite-precision margins and regularization. If screening overhead dominates, retain structured exact scoring or stop. [Derivations](../research/theory/STRUCTURED_SPLIT_SEARCH.md) and [sanity checks](../research/notes/2026-12-03-verification.md) exist; no gate passed yet.
+
+P2 (principal long-term theory): add near-best adaptive approximation relative to declared representation budget and work, restricted hierarchies first. Read Binev–DeVore, Donoho, AFEM axioms, reduced bases and Temlyakov; examine greedy interaction-discovery limits, lookahead, coarsening and multiple corrective spaces. Add operator-adapted bases: quantify objective-metric orthogonality vs locality and sparsity. A correct local split is not a global approximation guarantee. Compare with Owhadi, block coordinate descent, greedy forests and selected-configuration methods. No arbitrary tree instance-optimality claim.
+
+P3 (parallel): distinguish objective modification from metric change, estimand, coefficient correction, model selection, and statistical path. Add inverse-problem spectral filtering, infinitesimal boosting, shared reduced representations across related objectives, and auxiliary proposal-only search. [Theory notes](../research/theory/OBJECTIVE_AND_REPRESENTATION.md). P4 remains conditional: learn candidate ordering/accuracy/refinement only after measured bottleneck; acceptance remains certified.
+
+Immediate sequence: close R01/R02 audit; dense and vectorized reference; implement group/stale search; benchmark matched objective and candidates; then evaluate restricted near-best and geometry branches. Overall prospective score 8.5/10; no demonstrated publication-level breakthrough. See review for scores and novelty threats.

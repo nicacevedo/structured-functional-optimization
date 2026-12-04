@@ -12,3 +12,20 @@
 | C08 | Learned effort allocation improves net optimization cost with safe fallback. | Hypothesis | Comparator, regret or robustness analysis, held-out task evaluation |
 
 No new theorem or benchmark is claimed as established here. Add evidence paths and review dates when status changes.
+
+## 2026-12-03 additions
+
+| ID | Statement | Status | Evidence / next step |
+|---|---|---|---|
+| C09 | Fixed D+UU^T model admits low-dimensional exact gain and rank-one state update for unchanged leaves | Derived; synthetic checked | [Proof notes](theory/STRUCTURED_SPLIT_SEARCH.md), [rerun](notes/2026-12-03-verification.md); prior-art audit and regularization |
+| C10 | Group-ball and stale-gain inequalities bound current gains in exact arithmetic | Derived; synthetic checked | Same notes; numerical margins and tightness not established |
+| C11 | Old gain remains an upper bound for arbitrary coupled quadratic greedy refinement | Refuted | Two-coordinate counterexample in structured notes |
+| C12 | Dynamic screening reduces total work vs optimized exhaustive search | Hypothesis | Benchmark end-to-end; no runtime evidence |
+| C13 | Outcome-aligned Direct quadratic penalty preserves fully optimized subspace ordering under unrestricted coefficients and intercept | Derived special case | [Objective notes](theory/OBJECTIVE_AND_REPRESENTATION.md); broader characterization and review |
+| C14 | Adaptive tree representations can achieve near-best error at comparable work/budget under useful restrictions | Open | Binev–DeVore, AFEM, greedy-tree limitations; specify hierarchy and assumptions |
+| C15 | Operator-adapted basis can preserve useful tree locality with improved numerical geometry | Hypothesis | Owhadi, hierarchical bases, corrective forests; quantify trade-off |
+| C16 | Prior penalized learning curves demonstrate acceleration on the same objective | Open / not established | Older diagnostic scaling, initialization, step amplification and changed estimand confounds; recover traces |
+| C17 | Spectral approximation transfers to multiplicative common-point subspace-gain quality | Derived classical consequence | Structured notes; not an incremental split-value difference guarantee |
+| C18 | Exact local split choice guarantees good budgeted tree structure | Refuted in general | XOR zero first-split gain; literature on greedy discovery limitations |
+
+No new verified research-level contribution claimed. C09/C10 checks are synthetic, not proof or runtime superiority. C13 previous numerical checks not rerun in this update.

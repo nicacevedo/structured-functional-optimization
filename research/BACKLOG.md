@@ -14,3 +14,19 @@
 | R10 | P3 | Learning-based allocation feasibility | G2 and reliable certificates; cost-aware baselines |
 
 Priority labels P0/P1/P2/P3 here denote urgency, not project numbers. Convert to GitHub issues only after repository access is granted. Begin with R01 and R02; do not implement a production library yet.
+
+## Updated execution order (2026-12-03)
+
+| Task | Priority | Status / acceptance |
+|---|---|---|
+| R01 | Immediate | Partial [audit](notes/2026-12-03-closest-work.md); inspect algorithms/code for equivalent low-rank and dynamic search, close G0 only with defensible gap |
+| R02/R04 | Immediate | [Derived state and gain](theory/STRUCTURED_SPLIT_SEARCH.md); complete regularization, numerical stability, cost model and prior-art comparison |
+| R03 | Immediate | [Synthetic script](../experiments/verify_structured.py) checks dense gains; build independent exhaustive feature-threshold and histogram harness |
+| R05a | Next | Group-ball/stale bounds, safe numerical margins, dynamic priority queue, child cache rebuild; compare vectorized exhaustive reference |
+| R06 | Next | Matched-objective runtime including all preprocessing and updates; report speed losses, ties and failure cases |
+| R09a | Parallel literature | Near-best adaptive tree approximation: Binev–DeVore, AFEM, Donoho, greedy discovery limits; identify restricted hierarchy and work measure |
+| R09b | Conditional | Operator-adapted locality/orthogonality tradeoff and cost-aware lookahead; compare Owhadi and existing adaptive methods |
+| R08 | Parallel | Invariance/estimand, spectral paths, auxiliary oracle controls; recover historical traces if available |
+| R10 | Deferred | Learned effort allocation only after meaningful bottleneck and certificates |
+
+First gate remains G0; sanity checks do not close it. No new GitHub issue or manuscript required before evidence warrants it.
