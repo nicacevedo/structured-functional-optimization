@@ -84,3 +84,6 @@ See the [perspective equivalence audit](../research/theory/PERSPECTIVE_EQUIVALEN
 
 ## Reusable audit and incremental computation
 [Targeted review](../research/notes/2026-12-04-reusable-certificates.md): reusable holdouts, Learn then Test, paired optimality gaps, empirical Bernstein, dynamic tree contraction and incremental DP, exact pruning/knapsack, decision diagram caching. Strong novelty threats to generic reuse; audit actual algorithms and theorem scope before claiming differentiation.
+
+## Overlapping representation / transported certificate literature
+[Targeted review](../research/notes/2026-12-05-overlapping-certification.md): Frank-Wolfe/LPBoost/column generation; stochastic-programming optimality gaps and empirical likelihood; offline-online certified reduced bases 2010/2013/2025; shallow-tree pricing and ensemble verification/compression; functional ANOVA/GA2M. These are direct novelty threats to generic dual witness reuse, pricing, and low-order spans. Verify exact theorem/algorithm scope before any original claim.

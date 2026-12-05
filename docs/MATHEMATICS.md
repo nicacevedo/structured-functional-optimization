@@ -34,3 +34,6 @@ See [structured split search](../research/theory/STRUCTURED_SPLIT_SEARCH.md) for
 
 ### Compositional certificate caches
 [Derivations](../research/theory/COMPOSITIONAL_CERTIFICATE_CACHE.md): fixed-list simultaneous bound, shared statistical anchor, prior-weighted adaptive pruning, deterministic Young and saturated reference majorizers, exact fixed-grid state composition from homogeneous subtree roots, complexity O(L[M(h+1)+sum candidate sizes]) for arbitrary frozen prunings, tighter nested update cost, two-sided threshold/fallback. Classical ingredients; exact arithmetic, no interval proof or unrestricted statistical adaptation.
+
+### Transported ensemble certificates
+[Technical note](../research/theory/TRANSPORTED_ENSEMBLE_CERTIFICATES.md): exact scalar support-function bound for log concentration including t<1/4 nonconcave range, strongly-concave quadratic transport inflation and path covering, conic vs signed linear-state composition, exact atom-histogram updates across global refits, and bounded interaction-span annihilator. Independent audit and predeclared comparator scope essential. Classical ingredients, float64 checks, no independently established novelty.
