@@ -87,3 +87,6 @@ The [stable moment approximation notes](../research/theory/STABLE_MOMENT_APPROXI
 
 ### Computational certification refinement
 [Evidence](../research/notes/2026-12-04-computational-certification.md): positive numerical result for fixed hierarchy, polynomial sufficient-statistic envelope + penalized pruning, but end-to-end routing dominates learned CART. Focus on reusable statistical audits with charged total costs and justified simultaneous/sequential confidence; no claim for unrestricted boosting. Prospective 7.5–8/10 conditional, nearest literature audit still open. Park generic more complicated screening unless measured bottleneck warrants.
+
+### Reusable certificate composition
+[New evidence](../research/notes/2026-12-04-reusable-certificates.md) establishes conditional dense-path audit advantage with same-grid values and exact nested decision fallback. Separate numerical reuse (audit-adaptive lambda/reference safe on fixed functional) from statistical adaptation (incumbents frozen or valid prior). Arbitrary-pruning state composition extends beyond nested paths. Deep/sparse/one-selection negative cases. Focus on concrete dense compression/selection workload and overlapping-model tractability, not generic reusable holdout or generic tree DP novelty. No gate fully passed.

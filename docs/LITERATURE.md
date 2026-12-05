@@ -81,3 +81,6 @@ See the [perspective equivalence audit](../research/theory/PERSPECTIVE_EQUIVALEN
 
 ## Computational certification literature
 [Review and experiments](../research/notes/2026-12-04-computational-certification.md): size-optimal DP pruning, cost-complexity pruning, modern optimal tree solvers, stochastic-programming optimality-gap bounds, empirical likelihood, betting confidence sets. Classical ingredients; direct theorem/code audit required before novelty. No claim to outperform arbitrary optimal tree solvers; fixed pruning family is different.
+
+## Reusable audit and incremental computation
+[Targeted review](../research/notes/2026-12-04-reusable-certificates.md): reusable holdouts, Learn then Test, paired optimality gaps, empirical Bernstein, dynamic tree contraction and incremental DP, exact pruning/knapsack, decision diagram caching. Strong novelty threats to generic reuse; audit actual algorithms and theorem scope before claiming differentiation.

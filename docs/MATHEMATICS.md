@@ -31,3 +31,6 @@ See [structured split search](../research/theory/STRUCTURED_SPLIT_SEARCH.md) for
 
 ### Oracle gap certificates
 [Consolidated note](../research/theory/ORACLE_GAP_CERTIFICATES.md): fixed-comparator log envelope, sharp quadratic envelope in loss difference, five additive polynomial coefficients, exact/relaxed pruning and two-sided decision bounds on certificate (not true gap), chain and nonconvex tie obstructions. Conditional independent audit; no adaptive reuse or finite-precision proof.
+
+### Compositional certificate caches
+[Derivations](../research/theory/COMPOSITIONAL_CERTIFICATE_CACHE.md): fixed-list simultaneous bound, shared statistical anchor, prior-weighted adaptive pruning, deterministic Young and saturated reference majorizers, exact fixed-grid state composition from homogeneous subtree roots, complexity O(L[M(h+1)+sum candidate sizes]) for arbitrary frozen prunings, tighter nested update cost, two-sided threshold/fallback. Classical ingredients; exact arithmetic, no interval proof or unrestricted statistical adaptation.
