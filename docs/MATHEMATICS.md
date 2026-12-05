@@ -28,3 +28,6 @@ See [structured split search](../research/theory/STRUCTURED_SPLIT_SEARCH.md) for
 
 ### Task families and certifiability
 [Technical note](../research/theory/TASK_FAMILIES_AND_CERTIFIABILITY.md): exact nested rank-one task gain, average via small moment matrix, affine task heads, simple sphere-average/worst-case bound; collision mixture lower bound for honest relative capture, projection U-statistic upper confidence under known finite feature law. Classical ingredients; no original general inference or adaptive-tree theorem claimed.
+
+### Oracle gap certificates
+[Consolidated note](../research/theory/ORACLE_GAP_CERTIFICATES.md): fixed-comparator log envelope, sharp quadratic envelope in loss difference, five additive polynomial coefficients, exact/relaxed pruning and two-sided decision bounds on certificate (not true gap), chain and nonconvex tie obstructions. Conditional independent audit; no adaptive reuse or finite-precision proof.

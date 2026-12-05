@@ -42,3 +42,6 @@ Further [perspective-equivalence audit](research/theory/PERSPECTIVE_EQUIVALENCE.
 
 ## Task families and certifiability — 2026-12-04
 [Theory](research/theory/TASK_FAMILIES_AND_CERTIFIABILITY.md) and [evidence](research/notes/2026-12-04-task-family-certification.md): exact task-average nested gain via small matrix; stronger direct and pooled partition baselines, 200 synthetic training instances; collision lower bound on honest relative capture and standard quadratic-functional upper estimator. Distinguish learning from certifying. Shared structures alone not a contribution; no measured speed advantage or original breakthrough.
+
+## Computational certificate benchmark — 2026-12-04
+[Consolidated theory](research/theory/ORACLE_GAP_CERTIFICATES.md), [new numerical evidence](research/notes/2026-12-04-computational-certification.md), [small reference script](experiments/certificate_reference.py). Bounded-loss log envelope compressed into five leaf polynomial statistics; penalty pruning permits threshold decisions without exact DP. 525 exploratory case records; cached large hierarchies show substantial speed/width gains, raw learned CART routing eliminates most total speed advantage. Full timed code and CSVs supplied in conversation archive, not in this commit. Previous attempted update had not reached main. No production boosting or generalization claim.

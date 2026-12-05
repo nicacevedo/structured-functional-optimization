@@ -84,3 +84,6 @@ The [stable moment approximation notes](../research/theory/STABLE_MOMENT_APPROXI
 
 ### Task-family and certifiability refinement (2026-12-04)
 [Reassessment](../research/notes/2026-12-04-task-family-certification.md): generic shared representations not established superior, direct per-task and pooled structures strong. Exact mean gain via low-dimensional state remains supporting tool. Explicitly charge statistical certification as distinct cost; collision lower bound for relative population capture, standard known-discrete quadratic estimator. Reframe certification around well-specified comparator classes and absolute response unless justified population regularity. Broad adaptive representation discovery remains conditional; no gate passed.
+
+### Computational certification refinement
+[Evidence](../research/notes/2026-12-04-computational-certification.md): positive numerical result for fixed hierarchy, polynomial sufficient-statistic envelope + penalized pruning, but end-to-end routing dominates learned CART. Focus on reusable statistical audits with charged total costs and justified simultaneous/sequential confidence; no claim for unrestricted boosting. Prospective 7.5–8/10 conditional, nearest literature audit still open. Park generic more complicated screening unless measured bottleneck warrants.

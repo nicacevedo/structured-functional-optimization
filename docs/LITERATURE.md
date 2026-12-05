@@ -78,3 +78,6 @@ See the [perspective equivalence audit](../research/theory/PERSPECTIVE_EQUIVALEN
 
 ## Task-family / certification literature
 [New review](../research/notes/2026-12-04-task-family-certification.md): multitask transfer, random output projection boosting, constrained omniprediction, constrained widths, collision testing, quadratic-functionals and distribution-free regression inference. Closest work rules out generic novelty of sharing or U-statistics; targeted search, not full audit.
+
+## Computational certification literature
+[Review and experiments](../research/notes/2026-12-04-computational-certification.md): size-optimal DP pruning, cost-complexity pruning, modern optimal tree solvers, stochastic-programming optimality-gap bounds, empirical likelihood, betting confidence sets. Classical ingredients; direct theorem/code audit required before novelty. No claim to outperform arbitrary optimal tree solvers; fixed pruning family is different.
