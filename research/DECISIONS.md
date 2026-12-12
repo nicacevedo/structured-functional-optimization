@@ -91,3 +91,8 @@ Use PROJECT_SYNTHESIS.md as the entry point. Keep empirical optimization, popula
 ## 2026-12-12 — Fixed-order information and fixed sampling designs
 
 Treat higher-order lower/upper as restricted-family advances with classical approximation precedents; no arbitrary m limit at fixed amplification. Use pre-label allocation including uniform fallback and geometry/range proxy, not action-only variance as universal design. Do not credit coordinate centering as an established improvement. Maintain exact stratified reference separately from SVD benchmark. [Record](notes/2026-12-12-higher-order-stratified.md).
+
+
+## 2026-12-12 — Consolidation and geometry-versus-signal frontier
+
+Replayed three post-C167 local proof verification packages and reconciled the latest stored higher-order/stratified CSVs. Archived their research notes and new known-geometry result on scoped branch at owner request; raw historical archives and draft manuscript remain separate. Known-law rank upper is worst-case, not instance lower: exact-null single partition has water-fill instance complexity, with unequal-mass counterexample at fixed rank/A. New 54,000-draw synthetic study is exploratory and exposes nonuniform finite-sample constants. Adopt the geometry/signal/acquisition split and independent proof/novelty review gate. No main merge, G1/G2 pass, general deployment or new algorithm claim. [Record](notes/2026-12-12-consolidated-certification-frontier.md).
