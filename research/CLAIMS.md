@@ -314,4 +314,16 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C181 | Independent approximate Gram sandwich transfers known-geometry inference when eta<(b-a)/(a+b) | Classical matrix concentration/metric transfer; charge pilot rank, confidence and leverage cost |
 | C182 | Three local proof-verification entry points rerun; 54,000 new exploratory known-partition draws | Verified execution, not independent proof or universal coverage; 216 aggregate rows, errors at finite sample multipliers heterogeneous |
 
-[Consolidated proof/evidence](notes/2026-12-12-consolidated-certification-frontier.md); [restricted minimax](notes/2026-12-12-restricted-minimax.md), [moment geometry](notes/2026-12-12-moment-geometry.md), [overlapping circuits](notes/2026-12-12-overlapping-circuits.md). No G1/G2 pass. 
+[Consolidated proof/evidence](notes/2026-12-12-consolidated-certification-frontier.md); [restricted minimax](notes/2026-12-12-restricted-minimax.md), [moment geometry](notes/2026-12-12-moment-geometry.md), [overlapping circuits](notes/2026-12-12-overlapping-circuits.md). No G1/G2 pass.
+
+
+## Tolerant known-partition frontier — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C183 | Known positive partition masses, fixed 0<a<b<1: minimax sample complexity is Theta of crossing D_n>=1, D_n=min sum q_i^2/(n^-2+p_i/n) with caps p_i and sum b-a | Derived/unreviewed, uniform in p,d for fixed thresholds/errors; exact weighted separator and two-regime Hellinger mixture lower; not uniform as a tends to zero |
+| C184 | Substituting b-a into exact-null C180 can underestimate tolerant complexity by unbounded factor | Derived/unreviewed; dominant mass and m=ceil(epsilon^-4) equal tail cells, exact-null scale Theta(epsilon^-1) vs tolerant Theta(epsilon^-2) |
+| C185 | General known-law finite-support exact-null quadratic test with Frobenius-minimal matrix in convex hull of feasible high-gap theta theta' | Derived upper only; O(1/||M||F), reduces to C180 for partitions; efficient computation and matching general lower open |
+| C186 | Tolerant partition validation | 63 rational cases, 1,367 low/high grid pairs, 450 numerical Hellinger checks, 48,000 exploratory draws; not uniform confidence, independent review or deployment |
+
+[Proof and scope](notes/2026-12-12-tolerant-known-partition.md). No G1/G2 pass.
