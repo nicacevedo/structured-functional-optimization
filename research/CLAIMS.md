@@ -143,3 +143,14 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C95 | New geometry certificate is generally practically superior, total-sample optimal or publication-novel | Not established; validation budgets large, conservative coverage, limited data and comparator comparisons, independent review pending |
 
 [Theory](theory/VALIDATED_SUBMEASURE_GEOMETRY.md), [integration and evidence](notes/2026-12-12-integrated-geometry.md), three new Python/CSV experiment pairs. Keep C65–C87 and earlier negative results unchanged. No G1 pass.
+
+## Split-weight refinement — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C96 | Split curvature/moment weights yield unrestricted upper certificate with lost weight (1-b)^2/(1-alpha) and localized variance scaling kappa^2,kappa^4 | Derived by square completion and previous geometry/U-stat theorem; 1000 deterministic checks; independent review pending |
+| C97 | Square-root moment weighting reduces pointwise loss allowance with same worst-case covariance bound | Derived; quadratic moment changes, no uniform total-width ordering |
+| C98 | Residual-informed reference selection can mitigate residual-cancellation failure at matched total label budget | Exploratory: triple8 misspecified null useful in 30/30 vs 1/30 design-only, but cellwise/full fixed baselines narrower; no gain on adverse positive gap |
+| C99 | Split weights or pilot-label selection uniformly improve practical performance | Not established; unfavorable variance and split costs, four synthetic trained-model dictionaries, 30 replicates/configuration |
+
+[Theory and pilot](theory/SPLIT_WEIGHT_CERTIFICATES.md). Keep earlier negative results. No G1 pass.
