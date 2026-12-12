@@ -101,3 +101,7 @@ Replayed three post-C167 local proof verification packages and reconciled the la
 ## 2026-12-12 — Tolerant signal complexity
 
 Retain exact-null C180 separately from new C183 fixed positive tolerance, whose budget-dependent metric captures collisions and ordinary signal estimation. Counterexample C184 shows unbounded gap between exact-null at separation b-a and tolerant complexity at same separation. General moment-body quadratic upper is candidate, no matching lower. 48,000 exploratory draws and numerical/exact algebra checks do not establish calibrated practical constants. Closest testing literature differentiation incomplete. Prioritize independent review and known-law overlapping lower/upper theory, not more favorable simulation. [Proof and scope](notes/2026-12-12-tolerant-known-partition.md).
+
+## 2026-12-12 — Consolidation and first-paper start
+
+Owner approved merge sequence. Preserve complete nondivergent history and all adverse evidence. [Integrity audit](BASELINE_AUDIT_2026_12_12.md) records reproducible available suites and incomplete historical raw archives. Paper 01 core narrowed to amplification, population certifiability, localized separation and known-Gram contrast. Generic constrained moment dual is prior art; no independent novelty finding. Manuscript kept off public repository until release authorized. No G1/G2 pass.
