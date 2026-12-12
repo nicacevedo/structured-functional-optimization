@@ -197,3 +197,20 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C121 | Exact observed-row integer pivots remove redundancy without global support enumeration | Verified 90 artificially redundant dictionary trials; weighted projection remains float64, no rigorous numerical implementation or runtime scaling claim |
 
 [Research record](notes/2026-12-12-support-free-pooled.md), [scripts, summaries and manifest](../experiments/support_free_pooled_2026_12_12/README.md). 2700 new audits, 16740 method records (replay not independent), all exploratory. No G1 pass.
+
+## Numerical verification and practical decision audits — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C122 | Verified upper reference operator from exact-span integer transform and Gershgorin sandwich preserves unrestricted gap bound | Derived; 300 exact rational PSD-order checks; independent proof review pending |
+| C123 | Exact arithmetic for support-free Chernoff lower envelope, rational conditional statistic and outward confidence inversion removes dependence on trusted floating roots | Derived and implemented under declared bounded integer input contract; 711 occupancy threshold and 1000 log/sqrt checks; not formal software verification |
+| C124 | Integer gcd/LLL preprocessing can recover valid span conditioning without discarding directions | 120/120 repaired scaled/near-dependent cases; 60/60 injected faults still rejected; optional, not default |
+| C125 | Block leaf-row kernel counts shared leaves and exactly preserves local evaluation span; block separation upper-relaxes original | Derived classical identity; 100 exact checks, deep 64-tree stress; no peak-memory or end-to-end speedup claim |
+| C126 | Singleton squared-residual allowance can replace full mass charge using separate conditional bounded-mean confidence | Derived; mixed paired pilot, no universal improvement |
+| C127 | Natural interaction misspecification on trained stumps can make exact-span pooled inference substantially more informative than refinement | Exploratory 2400 audits across 12 models; conditional advantage, not evidence of deployment prevalence |
+| C128 | Joint confidence upper refit gap and lower fixed new-tree gain can certify action separation using shared independent audit | Derived union bound; 7200 synthetic decisions across matched budgets; strict decision resolved in all 1200 largest-budget draws, none at smaller budgets |
+| C129 | Current certificates generally resolve useful decisions on actual public holdouts | Not supported: 60 one-pass configurations, no separated action in 30 joint portfolio audits; small and convenience data |
+| C130 | Verified arithmetic resolves severe statistical amplification obstruction | Refuted as a general implication; 1600 adverse audits, rank24 positive gaps remain vacuous |
+| C131 | Verified reference is production-ready or externally validated | Not established: exact core arithmetic under input contract, upstream data/leaf verification, sparse scalability, independent audit and real deployment remain open |
+
+[Evidence, proofs, scripts and manifest](notes/2026-12-12-numerical-deployment.md). Exploratory, no G1 pass.

@@ -74,3 +74,7 @@ Prioritize independent proof and nearest-theorem audit of joint conditional cons
 ### Support-free pooled next discriminating experiments — 2026-12-12
 
 Prioritize omitted residual signal vs mass (singleton/occupancy/collisions), support-free joint confidence and exact observed raw leaf basis, residual-informed transfer vs Hoeffding with charged confidence, sparse exact overlapping defect with wall-clock/memory comparison, and variance-sensitive exponential inference for genuinely predictive independent auxiliary models. Mandatory natural residual defect distributions and held-out data, confirmatory power/calibration, external method replication and independent proof/novelty review. [Record](notes/2026-12-12-support-free-pooled.md).
+
+### Verified computation and external decision-audit gates
+
+Independent proof/code review, exact rank and sparse operator scaling, rigorous upstream residual/leaf encoding, memory/time-aware fallback, and representative larger real-world held-out audits with predeclared refit-versus-expand decisions and charged information budgets. Compare simple risk/refinement, full pooled and prior best adaptive transfer, appropriate external inference methods. Investigate risk-relative tolerance with joint risk lower confidence, grouped/temporal sampling and drift. [Record](notes/2026-12-12-numerical-deployment.md).
