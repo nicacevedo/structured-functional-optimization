@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-12",
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "sympy": "1.14.0",
+    "sklearn": "1.8.0",
+    "statsmodels": "0.14.6",
+    "lightgbm": "4.6.0"
+  },
+  "counts": {
+    "learned_scored_draws": 900,
+    "learned_scored_records": 5400,
+    "actual_holdout_configs": 30,
+    "actual_holdout_records": 360,
+    "identity_draws": 72000,
+    "identity_records_summarized": 144000,
+    "arithmetic_checks": 420,
+    "input_guard_checks": 16
+  },
+  "sha256": {
+    "contract.py": "3750c079ee79fac329d1c07376fa4e8171cd581046afd5277552d6dcf60cc2fd",
+    "summarize.py": "326b471be6fbda979127419b650ba775b6a5ae403b3a262e3e50d09364d52ed6",
+    "dimension_summary.csv": "9d940b85bca9d88cce87e9360c0af0a922365de9556f7dd4126da64dca654e9f",
+    "finite_pool.csv": "a7a4b7cb450ba7f1752ff4fe3f9a5c3ef4a183fab569c4ac831ff8d2959714e9",
+    "README.md": "669b35e1e1831992339e7a13c7239a59328073e3098b19a1f2510efb6525e040",
+    "benchmark.py": "16673c8a793f46d898f8bba0d3b0b10af20cba13fd8e388361a96789b4bd11f5",
+    "populations.csv": "58342a92e22b67763b8acc522c958cd38eea54785d7e38fc125d05725342bf3e",
+    "finite_populations.csv": "bb7c9f5eb94ee9cb30c1cfd7758dcde6f6b91ae59041dad5d9ea5651e9f01581",
+    "verify.py": "2cde2381a87b6c2d075217435def67f100a7e81c8b1785f2c38ebd1010e28e5e",
+    "RESEARCH_NOTE.md": "70bf22d4aaba7e1ebad7a5461f01734a1a96b4415e1a7b8437a96eb28d39c672",
+    "frozen_frame.py": "be528e7079c8561809c0e95249adc7585a899f7c1a1353214d59d1cf8bc65db7",
+    "finite_pool.py": "93c0ef14b801d4c653aea18115687382b6219b142b2a86af6fbc34ee195a7ba8",
+    "finite_summary.csv": "15a368040c12b3c08433c1d5263624d71e60a8ee92a535514652c8305abab51f",
+    "dimension.py": "d66d8d06d528eefc37ff05ce42f89a6a67f34e2858ccec9f0c269c6670f92892",
+    "verification.csv": "7e9e577f00380164d4d096d4dadde70d584d778d1d31ea063f7ed19ffdd85bcd",
+    "public_summary.csv": "fd6c3c515bd17e54eb67d61e08c74361983a42270f150478c1a8e5be70b98c8c",
+    "synthetic_summary.csv": "ae7bc2b5c2a09c3fd2a0a6e6a6580a25a04ea876e9f78ac759e64e14d2cbfb7e",
+    "synthetic.csv": "6aff3ad1d53b33394cb61b4b52961befb19d006e3459fedf532e7706e2ae2f6d",
+    "public.csv": "a35d43a03234fc376e7c94bcc7ab08c09428593420cb7ed73bbfaa15fcbbc3f7",
+    "dependencies/deployment_benchmark.py": "6affaa0d3fcf7c34debaba7e6cad685d57f50e351d33c695ce11c51c2f83c625",
+    "dependencies/leverage_transfer.py": "0b4acefe5e454231ec88b1a8da9809230040838dfd02b06dd170883fed645926",
+    "dependencies/factorized.py": "ab80d7f05d8176aff7b5fc7a07842c6916de1d37dc99f85ad819e031a74fb284",
+    "dependencies/verified_pooled.py": "e65507abad3295ea6ccb93e4fac14341ec14f15da73a9975e959cbdc58614110",
+    "dependencies/action_audit.py": "2ccf654990ff8bbd0c157516216fe6a0559ad6c032d015c8c63d6d56c88fe6ae"
+  }
+}

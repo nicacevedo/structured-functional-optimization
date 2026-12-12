@@ -226,3 +226,17 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C136 | Stronger small-block paired SAA with frozen range and empirical Bernstein resolves relative action comparisons | Exploratory 360 new paired draws; fixed debiased EB b64 all60 at n16384,m0; honest grid32/60; not strict joint stopping |
 
 [Compact theory and evidence](notes/2026-12-12-factorized-leverage.md). 2,880 scored draws, 20,520 evaluations, 30 unscored public audits. Full local archive available; bulk artifact upload unconfirmed. No G1 pass.
+
+## Frozen-frame directional inference — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C137 | Training-frozen invertible integer transformation with global threshold-group norm cap preserves comparator; exact shifted Gram positivity verifies proposed spectral bounds | Derived classical arithmetic, 420 exact checks, 16 guard/fallback checks; no formal software verification |
+| C138 | Direct population residual-moment norm and risk-localized empirical projection can certify unrestricted gap using validated curvature and residual-weighted moment geometry | Derived fixed-direction scalar concentration; no cell occupancy required, full frozen frame and useful curvature required; classical ingredients, independent review pending |
+| C139 | Direct frozen-frame methods materially improve certificates on favorable ordinal-interaction populations | Exploratory six new models, 180 draws; independent case relative separation 60/60 vs pooled 0/60; moderately correlated unresolved, strong correlation true negative |
+| C140 | Preconditioning/direct inference resolves stopping on some actual public holdouts | Conditional evidence: six reused fair-affairs holdouts, mean 3/6, plug 4/6 at .025; other 24 not resolved at .05; no deployment claim |
+| C141 | Fixed-direction scalar MGF mean certificate extends to uniform finite-pool sampling without replacement | Derived using Hoeffding convex comparison, conditional on fixed training and pool; RAND HIE 720 draws, finite row population only; iid quadratic/EB proof not transferred |
+| C142 | Directional mean dominates quadratic debiasing at all ranks | Refuted by known identity covariance diagnostic, 72000 draws, high-rank mean noise dominates; not unknown-geometry benchmark |
+| C143 | Current new methods establish representative external deployment or positive real-data expansion superiority | Not established; UCI download failed, RAND candidate gains below true refit gaps; actual holdouts reused and iid assumptions unverified |
+
+[Detailed evidence and proofs](notes/2026-12-12-frozen-frame-directional.md). Exploratory; no G1 pass.

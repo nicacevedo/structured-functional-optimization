@@ -107,3 +107,7 @@ Direct precedents include Painsky (2025), Confidence Intervals for Parameters of
 ### Verified numerical implementation
 
 Classical foundations: Higham, *Accuracy and Stability of Numerical Algorithms* (SIAM); Rump, [Verified Bounds for Least Squares Problems and Underdetermined Linear Systems](https://doi.org/10.1137/110840248); [FLINT exact integer linear algebra](https://flintlib.org/doc/fmpz_mat/linear-algebra.html). The project combines classical Gershgorin, integer/modular rank, lattice preprocessing and rational concentration checks with one-sided statistical operator relaxation. No originality claim for the numerical algebra or probability inequalities. [Evidence](../research/notes/2026-12-12-numerical-deployment.md).
+
+### Frozen-frame geometry and finite-pool inference (2026-12-12)
+
+Classical optimal design (Kiefer–Wolfowitz equivalence; Acta Numerica 2024 Optimal experimental design: Formulations and computations) is relevant to global leverage but here population distribution fixed. Fixed-direction Bernstein/empirical Bernstein (Maurer & Pontil 2009, arXiv:0907.3740), scalar Rayleigh extremum inference and integer Sylvester checks are classical tools. Hoeffding (1963), Theorem 4, convex comparison and Bardenet & Maillard (2015), doi:10.3150/14-BEJ605, justify scalar MGF transfer to uniform finite-pool sampling without replacement. No generic new concentration claim; compare independent theorem conditions and finite-sample costs. [Record](../research/notes/2026-12-12-frozen-frame-directional.md).

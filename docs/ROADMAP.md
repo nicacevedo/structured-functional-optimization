@@ -143,3 +143,7 @@ G0a: independently review the amplification, localized Hellinger and submeasure 
 ### Numerical verification and practical decision gates — 2026-12-12
 
 [Benchmark and verified reference](../research/notes/2026-12-12-numerical-deployment.md) provides N3-style exact core arithmetic under a bounded integer-data contract, with block fallback and verified numerical direction; N4 production integration not reached. Natural trained interaction models provide action-separation evidence, public holdouts mostly unresolved. Next: independent mathematical/code audit; scalable sparse modular/verified linear algebra with measured memory and time; larger representative external audits, predeclared absolute and risk-relative decision tolerances, charged information budgets, strong applicable external comparators. Simple energy/refinement remain mandatory. No G1 pass.
+
+### Frozen-frame directional inference gate — 2026-12-12
+
+[New evidence](../research/notes/2026-12-12-frozen-frame-directional.md): direct moment mean and risk-localized empirical projection with training-only verified whitening can bypass occupancy and conditional transfer for small well-supported representations; negative high-rank and public-data evidence retained. Next gate: geometry/dimension-adaptive confidence-controlled portfolio, better global caps and finite-population correction, representative independent deployment splits with action advantage, external competitors and independent proof/software verification. No G1 pass.
