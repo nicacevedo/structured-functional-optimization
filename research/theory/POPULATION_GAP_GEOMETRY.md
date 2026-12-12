@@ -47,3 +47,14 @@ Proceed: theorem-level novelty check of rare-cycle bound and localized modulus; 
 ## Numerical verification
 
 See experiments/rare_cycle_verification.py and experiments/conditional_cycle_pilot.py. All synthetic. Independent dense weighted least squares checks: max absolute closed-form error 5.70e-14; 500 random connected weighted graphs, insertion max error 2.78e-15; no range/lower-envelope violations; 500 conditional quadratic moment checks max expectation discrepancy 1.95e-16, max exact variance / derived bound .488. These are sanity checks, not proof. Conditional cycle pilot: 12 configurations x 1000 null datasets; compare median certificate width, not calibrated power or coverage. See CSV. Lower envelope very conservative, mass penalty dominates. No real LightGBM experiments, no independent review, no full prior-art audit.
+
+## Bounded-correction distinction
+
+For the rare-cycle construction with closing mean zero, impose |v_e|<=R on every possible edge, including the closing edge. By symmetry and Jensen, for fixed path sum the optimal path predictions are equal to a; the closing prediction is L a. Thus a*=min(R/L,(1-pi)/(1-pi+pi L^2)) for R>=0, and the bounded gap is (1-pi)(2a*-a*^2)-pi L^2 a*^2. For fixed R it is at most 2R/L in both populations, so the constant-gap separation disappears. This is a different estimand, not a solution to unrestricted certification. More generally bounded corrections have uniformly bounded gain, so standard uniform empirical-process or the original bounded log certificate is an applicable baseline. The unrestricted rare-cycle mechanism requires large implied correction predictions; measuring them on real dictionaries is a key falsification test.
+
+## Explicit next tests (not executed)
+
+1. Compare the new lower bound with exact theorem hypotheses in Kong–Valiant, network fixed-effect regression, regression testing, and stochastic optimality-gap estimation; no original publication claim until review.
+2. Freeze real tree dictionaries using training only; measure supported common-refinement size, rare edge mass, effective resistance, cycle inconsistency, maximum implied prediction, and whether actual corrections respect reasonable functional bounds. Use independent covariates for geometry validation.
+3. Evaluate known-geometry, independent Gram, conditional reference, bounded log and strong higher-order/statistical competitors at matched estimand, confidence and sampling access. Include rare cycles and near-null alternatives rather than only exact null. Report useful-certification probability and binomial CIs for coverage; account for unlabeled geometry and computation.
+4. Study directional/cycle-specific bounds and coarse-space correction only if geometry data show favorable structure; generic worst-case full geometry cannot be assumed cheap. Simultaneous paths and computational reuse remain supporting work.
