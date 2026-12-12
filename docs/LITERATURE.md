@@ -115,3 +115,7 @@ Classical optimal design (Kiefer–Wolfowitz equivalence; Acta Numerica 2024 Opt
 ### Paired action and finite-pool scalar inference
 
 Mak, Morton & Wood (1999), DOI 10.1016/S0167-6377(98)00054-6, common-random-number SAA optimality gap; Bayraksan & Morton, Assessing Solution Quality in Stochastic Programs; Maurer & Pontil (2009), arXiv:0907.3740, empirical Bernstein. The new feasible-anchor shift is classical projection/optimization algebra. Candidate contribution is structured unrestricted remainder certification and verified finite-pool action integration. Finite-pool variance-sensitive scalar method uses Hoeffding convex comparison and Bernstein, not a new general concentration theorem. [Comparison and limitations](../research/notes/2026-12-12-paired-refit-action.md).
+
+### Project synthesis: additional closest-work scope
+
+Direct-sum rare-circuit obstruction uses classical moment matching/collision-mixture testing, not a new generic lower-bound technique. Full-known-covariate finite-pool difference estimation has direct precedents in model-assisted survey sampling (GREG/difference estimators), prediction-powered inference and paired optimality-gap inference. Compare their targets, design assumptions and confidence guarantees before claiming novelty; proposed integration is joint quadratic restricted value and paired action remainder with known geometry. [Proof and scope](../research/notes/2026-12-12-project-wide-audit.md).

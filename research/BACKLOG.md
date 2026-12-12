@@ -86,3 +86,7 @@ Validate a predeclared low-rank directional vs high-rank quadratic vs support-fr
 ### Feasible-anchor action priorities
 
 Measure actual refit + expansion cost, benchmark larger independent applications, predeclare action margins, include intentionally weak feasible refits and clear reverse-action alternatives, selection based on training only. Investigate shared variance validation and finite-pool known-covariate contrasts/stratification, singular and higher-rank paired remainder, repeated action decisions. Avoid further favorable tiny-stump simulations as substitute for representative deployment. [Evidence](notes/2026-12-12-paired-refit-action.md).
+
+### Post-synthesis priorities
+
+1. Independent proof/novelty and verified arithmetic contract audit; reconstruct earlier missing raw records and complete link audit. 2. Predeclare external action and stopping tests, acquisition plus compute cost, useful margin, reverse alternatives, strongest competitors. 3. Dimension/amplification upper/lower gap, active versus passive information and honest adaptive label design. 4. Joint full-pool action refinements and high-rank/singular regimes with explicit geometry cost. See [synthesis](PROJECT_SYNTHESIS.md) and [audit](CLAIM_AUDIT_2026_12_12.md).

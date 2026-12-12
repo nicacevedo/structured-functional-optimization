@@ -44,3 +44,7 @@ Mandatory baselines now include direct residual-energy U, full-refinement condit
 ### Action comparison protocol refinement
 
 Freeze feasible v0, total expansion g and training-derived caps before audit. Compare the same D=Delta_V(r)-G_r(g) across methods; g=v0+tree differs from older standalone-tree targets. Charge full confidence for each upper or joint interval; lower >0 certifies feasible refit dominates. Report favorable/unfavorable population action margins, absolute decision rates, unresolved, false certification, exact input contract, label/covariate/training/runtime costs separately. Never count paired replays as new independent draws or public holdout bounds as scored population coverage. [Benchmark](../experiments/paired_refit_2026_12_12/README.md).
+
+### Project-wide evidence ledger and full-covariate audit protocol
+
+[Evidence audit](../research/CLAIM_AUDIT_2026_12_12.md) reconciles stored coverage flags and counts in selected archived schemas, excludes duplicate checkpoint shards, retains negative controls. Do not aggregate heterogeneous rows as iid evidence or claim every truth was recomputed. Full-covariate finite-pool action benchmarks charge all pool covariates and freeze model, expansion, feasible anchor and auxiliary before uniform distinct-ID label acquisition; midpoint and predictive auxiliary comparisons at matched information. Report joint and marginal intervals separately. [Reproduction](../experiments/project_audit_2026_12_12/README.md).

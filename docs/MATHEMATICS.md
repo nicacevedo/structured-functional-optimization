@@ -75,3 +75,7 @@ Squared-loss submeasure inequality: for 0<=alpha<=1, Delta_P<=Delta_alpha+E[(1-a
 ### Paired feasible-anchor action inference
 
 For v0 in V, D=Delta_V(r)-G_r(g)=E Z+Delta_V(r-v0), Z=(r-g)^2-(r-v0)^2. Same exact identity empirically. A lower confidence bound on E Z and upper on E Z plus remainder U give a jointly valid interval with allocated confidence. Feasible anchor membership and training freeze are essential. For h=g-v0, Var(Z)=4E[h² Var(r|X)]+Var(h²-2h(E[r|X]-v0)). For SRS fixed pool use scalar bounded second-moment KL upper plus fixed scalar Bernstein with sample/complement variance factor min(n,P-n)/n², intersect deterministic completion; no iid empirical Bernstein transfer. [Proof and implementation details](../research/notes/2026-12-12-paired-refit-action.md).
+
+### Consolidated functional value and direct-sum / full-pool action theory
+
+[Unified scope](../research/PROJECT_SYNTHESIS.md) distinguishes loss normalization, information regimes, comparator containment and action decisions. [Proof note](../research/notes/2026-12-12-project-wide-audit.md) gives a collision-mixture lower bound Omega(sqrt(k)(A+a A^2)) on disjoint rare-circuit blocks, and joint finite-pool action inference with full covariates, a frozen auxiliary and two fixed-direction concentration events. Exact projection anchor eliminates midpoint auxiliary cross variance proxy; deterministic census exact. Derived/unreviewed, not universal minimax or active-label result.

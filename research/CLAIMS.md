@@ -266,3 +266,17 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C155 | Current methods establish general representative external action utility | Not established: 30 actual public holdouts, one individually valid fair-affairs upper after cap refinement, no joint interval resolves a decision; no scored truth, selection and iid assumptions unresolved |
 
 [Theory, evidence and limitations](notes/2026-12-12-paired-refit-action.md). No G1 pass.
+
+## Project-wide reassessment — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C156 | Eight-family map reconciles the first 155 claims and their information regimes; selected archive evidence can be checked against stored scores | Internal inventory and record-level audit only; eight ZIPs/239 listed hashes, 399438 selected records, not independent verification of all proofs or targets |
+| C157 | Direct sums of k rare-circuit blocks require Omega(sqrt(k)(A+a A^2)) passive observations at fixed separated tolerances and suitable fixed confidence/power | Derived/unreviewed collision-mixture lower bound for specified family, 315 exact rational checks; six float artifacts retained; no general minimax equality |
+| C158 | Full-known-covariate finite-pool difference estimator admits a joint action upper bound using two fixed-direction events and a third for an interval | Derived/unreviewed; binary bounded labels, uniform distinct-row SRS, frozen actions and auxiliary, exact full span; stronger information than passive audit |
+| C159 | Full-pool projection of expansion onto existing span is feasible and makes cross variance proxy zero for midpoint auxiliary; plug-in action contrast invariant to feasible anchor | Derived classical projection and shift algebra; no optimal-anchor universal claim |
+| C160 | Full-known-covariate joint bound improves action resolution in tested RAND finite-row populations | Exploratory 1464 new floating draws, 17568 method rows; 372 exact grid records, 3049 enumerated small-pool subsets; 179/180 vs 167/180 one-sided at n8192 matched full geometry; rational joint interval 60/60 trained and 60/60 reversed at n8192 |
+| C161 | General external deployment superiority and independently verified mathematical originality | Not established; reused RAND row populations, no cost-matched incomplete-pool comparison, no independent review |
+| C162 | Prediction auxiliary uniformly improves full-pool action certificates | Not supported; midpoint often tighter due to guaranteed residual cap; auxiliary quality and confidence must both be charged |
+
+[Consolidated theory](PROJECT_SYNTHESIS.md); [claim audit](CLAIM_AUDIT_2026_12_12.md); [new evidence](notes/2026-12-12-project-wide-audit.md). Historical claims retained; no G1 pass.

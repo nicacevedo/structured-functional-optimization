@@ -155,3 +155,7 @@ G0a: independently review the amplification, localized Hellinger and submeasure 
 ### Paired action next gates
 
 [Feasible-anchor benchmark](../research/notes/2026-12-12-paired-refit-action.md) supports conditional information savings and positive finite-row action results, not general deployment. Next large genuinely independent holdout data and application-specific action margins/costs; stronger reverse-action populations, training-only anchor selection including adverse refits, paired pooled/singular and higher-rank bounds; repeated decisions with fresh audits or sequential guarantees; independently review theory and software. Full-known-pool covariate design and stratified label acquisition are distinct information settings. No G1 pass.
+
+### Consolidated current gate
+
+Read [research synthesis](../research/PROJECT_SYNTHESIS.md) and [claim audit](../research/CLAIM_AUDIT_2026_12_12.md) before further extensions. Highest priority independent theorem/code review and confirmatory independent workloads with charged full costs, both action signs, conventional feasible-action/SAA comparators and regime-matched external methods. Theory: close dimension-amplification gap; distinguish passive, known geometry, and active full-pool labels; investigate honest allocation and high-rank/singular joint bounds. Park unsupported universal optimization speedup and generic portfolios. No G1 pass.
