@@ -94,3 +94,12 @@ Measure actual refit + expansion cost, benchmark larger independent applications
 ### Higher-order / stratified priorities
 
 Sharp rational-function best approximation and dual moment matching, finite A constants, exact-null vs tolerant regimes; label-only known geometry obstructions; validated generalized spectral proxy and allocation optimizing actual confidence bound; covariate cost, external workloads, classical survey baselines; sequential design only after proof. [Continuation](notes/2026-12-12-higher-order-stratified.md).
+
+
+### Post-consolidation discriminating gates (C168–182)
+
+1. Audit exact statements and closest prior theorems: C172 boundary tilt, C176 nonlinear moment functional conditions, C180 water-filled known-marginal exact-null test; independent reviewer, not another self-check. Separate classical polynomial/weighted chi-square and projection machinery from tree-specific contribution.
+2. Seek general known-law projection-space instance complexity and a tolerant analogue of C180, with counterexamples; jointly characterize charged labeled and unlabeled observations without conflating oracle geometry and learned geometry.
+3. Low-dimensional interface: finite repeated local types, uniform inverse stability, heterogeneous block masses, singular and growing interfaces. Prove or refute candidate general rates; no generic monotonic overlap claim.
+4. Predeclare fixed action margins, both signs, adverse and natural learned dictionaries, independent training/population seeds, strongest information-matched baselines, cost/runtime and failure accounting. No further favorable toy sweeps without discriminating value.
+5. Freeze first paper on unrestricted frozen squared-loss correction, exponential geometry obstruction, localized modulus, restricted rates and overlap example, known-law contrast. Develop manuscript and proof review in parallel; retain constructive action/active/nonquadratic work separately. [Audit](notes/2026-12-12-consolidated-certification-frontier.md). No G1/G2 pass.
