@@ -66,3 +66,7 @@ R09g exploratory direct/shared/pooled comparison complete; no matched time/stora
 ### Next decisive gate: relaxation-first certification (2026-12-12)
 
 Prioritize a preregistered matched-budget benchmark with genuine high-noise/cancellation and under/overfit models, stronger baseline energy/refinement, external validation and stable numerical rank checks. Investigate intermediate blockwise relaxations and predeclared escalation/portfolio costs. Avoid further generic global-geometry refinements until a meaningful workload beats the simplest valid upper relaxations. [Evidence](notes/2026-12-12-geometry-validation-benchmark.md).
+
+### Next closest-work gates — 2026-12-12
+
+Prioritize independent proof and nearest-theorem audit of joint conditional consistency and split-averaged tails; known-geometry model-free control-variate and properly specified Gaussian/CHIVE benchmarks; strongest applicable SAA/empirical likelihood methods; realistic natural high-noise independent ensembles; joint geometry-mass confidence and blockwise consistency only where measured defect warrants; numerical safe containment and charged runtime. [Record](notes/2026-12-12-literature-consistency.md). No broader engineering until meaningful advantage survives these baselines.

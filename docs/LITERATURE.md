@@ -95,3 +95,7 @@ The [new validated-submeasure theorem](../research/theory/VALIDATED_SUBMEASURE_G
 ### Scalar geometry validation (2026-12-12)
 
 The new fixed-frame scalar eigenvalue confidence bound uses classical Rayleigh quotient inequalities and bounded-mean Chernoff/KL inversion; see Tropp, An Introduction to Matrix Concentration Inequalities, and Waudby-Smith & Ramdas, Estimating means of bounded random variables by betting (JRSS B 2024). It is not a new concentration inequality. The relaxation hierarchy is also classical projection geometry; candidate value is the statistical/computational tradeoff in structured model audits. [Evidence](../research/notes/2026-12-12-geometry-validation-benchmark.md).
+
+### Closest statistical benchmark refinement (2026-12-12)
+
+[Detailed comparison matrix](../research/notes/2026-12-12-literature-consistency.md). Add Livne, Azriel & Goldberg (2025), https://doi.org/10.1016/j.jspi.2024.106207: direct model-free best-linear signal estimation with known covariate distribution and zero-estimator variance reduction. Also nonasymptotic optimal-value inference https://doi.org/10.1080/10556788.2017.1350177, HodgeRank https://doi.org/10.1007/s10107-010-0419-x, Hsu–Kakade–Zhang https://doi.org/10.1214/ECP.v17-2079, Gine–Latala–Zinn https://arxiv.org/abs/math/0003228, empirical Bernstein U-statistics, effective support, discrete functional estimation, recent 2024–2026 semisupervised/stochastic-optimization work. Classical ingredients, targeted review only; external code replication still required.

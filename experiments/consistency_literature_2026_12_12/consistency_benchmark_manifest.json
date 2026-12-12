@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-12",
+  "audit_runs": {
+    "main": 3780,
+    "SAA_grid": 100,
+    "main_replays_not_new": 15120
+  },
+  "evaluations": {
+    "main_and_replays": 47880,
+    "SAA_grid": 1400
+  },
+  "exact_conditional": {
+    "configurations": 500,
+    "states": 297498
+  },
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "lightgbm": "4.6.0",
+    "sympy": "1.14.0"
+  },
+  "hashes": {
+    "consistency_benchmark.py": "adeed1d721599c6dd260e4ded3a996a2e66bfacb8509d42275c2fc3ba2d13e9b",
+    "pooled_consistency_refinement.py": "1825e47585e5b6e2ca4806fe13b6e07205c8764cd0424bcf610d53489dc8547e",
+    "exponential_consistency_benchmark.py": "a3b8a64f1a01616f99c8b72902e1b1823584208cd1e136794d820da3728a6f4a",
+    "conditional_exponential_verification.py": "b2afd10375ccc89c0f6ad3863db74e457726f3bc29f57cb14c44b0a8f5a9dc96",
+    "saa_block_sensitivity.py": "f36b8bb7876b554742620a75d0f396e268d5a8d228d9aaa4cee839372f7760c5",
+    "consistency_summary.csv": "a3d286f38e3a8bb2f8dfc35fe91559e924f10bd70b49caba232afa91ece79b13",
+    "pooled_consistency_summary.csv": "e7fcad621dee0bac87acebdf0f81386d66914af8e751880ed797e6144c02bc92",
+    "exponential_consistency_summary.csv": "ec7e5f6aa7fc67580163e4c992a93a5bcc078f8a35eadfc3615d6493a2e37dc5",
+    "conditional_exponential_verification.csv": "3ffc693300a71e51014bedb0ecdebdfee33ea0d99c4495caab8ff066fc24a7a7",
+    "saa_block_sensitivity_summary.csv": "8e8a5910ffbaefa0786305bc3e7f55fe47335ebd80aed5a99b1f76e5f00f166f",
+    "consistency_raw.csv": "d456da3bd34ba79613e2ebd6c0cdad8ebd6dda088cfd8d6ab7f4dd859022c697",
+    "pooled_consistency_raw.csv": "fbebed362812b57f5e04cf1925404ddee56c689dfbf33d3212eba96b2f370c1a",
+    "exponential_consistency_raw.csv": "a3b3928b92c0ae8bd9567f6cb737dd54de0398bf8d4ef6d1bac8533b2418628c",
+    "saa_block_sensitivity_raw.csv": "7bd2de43da180e8ebf523b9cb90a7f81173b32a5c4f91954a5eb3f585904f8d0",
+    "weighted_geometry_pilot.py": "3cc16963782ee38d66e835c537ac71433784080b8b2554535764f41aece41f3d",
+    "amplification_verification.py": "f4f5eafdcc15d0e9c01fbf6a2120d02ab056221b7da62f077af2b965920a683a",
+    "frozen_tree_geometry_pilot.py": "6253ad7bebb3f2835338db61669198d9ae988cf71d0b28d68e85e8ec6696691d",
+    "geometry_validation_benchmark.py": "1c28707299315824c411870f495fd6f3e2a45fa54e3133bdbc363d8665c71908",
+    "refinement_baseline_benchmark.py": "1bc6120b866676540db83e3bf5e8d43c349ffad374f2a8ad27cef8c7678df4f1",
+    "trained_residual_stress.py": "516ecff59c705a9cbf1c65814a143a1620ea2cbd069141c3a88276ef202b7c6d",
+    "consistency_literature_note.md": "40bc0a42c42ffe849b704420453518bb9c82a05ed584e4ea39a59446f4cfd36f",
+    "consistency_benchmark_readme.md": "f5f7ff8ccb8fcaf21a7bd0093b2fefa2a60c37cba6bae8ef0416fed067b9353d"
+  },
+  "limitations": [
+    "exploratory",
+    "known finite allowable support",
+    "binary residuals in new main",
+    "float64 not certified",
+    "no external code replication except adapted SAA",
+    "no wall-clock superiority measured"
+  ]
+}

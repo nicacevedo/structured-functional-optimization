@@ -168,3 +168,17 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C106 | Existing float64 rank decisions are invariant under equivalent rescaling | Refuted in 500 scaling stress cases; column equilibration repairs diagonal-scaling example, no generic numerical guarantee |
 
 [Evidence, scripts, manifest](../experiments/geometry_validation_2026_12_12/README.md). All exploratory. No G1 pass.
+
+## Literature and joint conditional consistency — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C107 | Model-free best-linear signal estimation and control-variate debiasing have direct prior art, especially Livne et al. 2025 | Verified targeted literature review; no generic originality claim |
+| C108 | Pooled joint quadratic reference operator K=D_(a-q)+sqrt(D_q)P_q sqrt(D_q) yields honest original-gap upper bound charging a-q by conditional signal | Derived; conditional geometry selection and independent/iid audit assumptions; independently unreviewed |
+| C109 | All-pairs conditional quadratic estimator admits localized exponential inference via balanced-split averaging, Gaussian integration and Chernoff | Derived classical machinery; 500 exact conditional configurations, no tested mgf violation; independent proof/closest theorem review required |
+| C110 | Disjoint circuit relaxations can use local maximum amplification and conditional design inference without unlabeled covariates | Derived; positive block-structured cases, mixed/negative learned-dictionary pilot |
+| C111 | Pooled exponential method improves tested faithful-geometry and refinement comparisons on some learned cancellation populations | Exploratory 3,780 matched audit datasets, not universal superiority; no real deployment |
+| C112 | Bounded block SAA and conditionally debiased SAA are honest finite-sample baselines | Derived from classical optimism and bounded mean inference; fixed and six-size grid pilots, not replication of all external optimal-value methods |
+| C113 | Conditional exponential refinement uniformly dominates Cantelli | Not established; no observed increases on tested draws, but no general uniform ordering; pooled selector changes with tail rule |
+
+[Research record](notes/2026-12-12-literature-consistency.md), [scripts, summaries and manifest](../experiments/consistency_literature_2026_12_12/README.md). All exploratory. No G1 pass.
