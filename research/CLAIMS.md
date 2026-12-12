@@ -214,3 +214,15 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C131 | Verified reference is production-ready or externally validated | Not established: exact core arithmetic under input contract, upstream data/leaf verification, sparse scalability, independent audit and real deployment remain open |
 
 [Evidence, proofs, scripts and manifest](notes/2026-12-12-numerical-deployment.md). Exploratory, no G1 pass.
+
+## Factorized computation and fixed-frame leverage — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C132 | Exact diagonal-plus-low-rank evaluation preserves the verified conditional statistic and concentration proxies | Derived classical algebra; 60 exact paired tests; low-rank isolated speedup, high-relative-rank slowdown; no end-to-end claim |
+| C133 | Fixed audit-independent bounded frame and validated population leverage permit empirical-design transfer without lower population weights | Derived; independent proof review pending |
+| C134 | Leverage transfer improves strict action resolution on favorable binary stump populations | Exploratory 720 audits on same six frozen models; all120 at 8192+32768 and 16384+0 vs prior 0/120 |
+| C135 | Leverage transfer uniformly improves pooled or actual public audits | Refuted; rare/singular all fallback, 2/30 public validations both worse than pooled |
+| C136 | Stronger small-block paired SAA with frozen range and empirical Bernstein resolves relative action comparisons | Exploratory 360 new paired draws; fixed debiased EB b64 all60 at n16384,m0; honest grid32/60; not strict joint stopping |
+
+[Compact theory and evidence](notes/2026-12-12-factorized-leverage.md). 2,880 scored draws, 20,520 evaluations, 30 unscored public audits. Full local archive available; bulk artifact upload unconfirmed. No G1 pass.
