@@ -151,3 +151,7 @@ G0a: independently review the amplification, localized Hellinger and submeasure 
 ### Shared-confidence and finite-pool continuation
 
 [Theory and experiments](../research/notes/2026-12-12-shared-finite-audit.md). Two directional bounds share one population-optimizer moment event; exact SRS correction and finite-population variance factors enable a quadratic branch. Use complement concentration and deterministic subset fallback for known finite pools. Quadratic branch not recommended by default at low rank. Next gate: matched sequential acquisition, independent training geometry selection and large independent action-level workloads; independent proof and numerical review. No G1 pass.
+
+### Paired action next gates
+
+[Feasible-anchor benchmark](../research/notes/2026-12-12-paired-refit-action.md) supports conditional information savings and positive finite-row action results, not general deployment. Next large genuinely independent holdout data and application-specific action margins/costs; stronger reverse-action populations, training-only anchor selection including adverse refits, paired pooled/singular and higher-rank bounds; repeated decisions with fresh audits or sequential guarantees; independently review theory and software. Full-known-pool covariate design and stratified label acquisition are distinct information settings. No G1 pass.

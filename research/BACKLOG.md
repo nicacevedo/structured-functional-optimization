@@ -82,3 +82,7 @@ Independent proof/code review, exact rank and sparse operator scaling, rigorous 
 ### Frozen-frame next gates
 
 Validate a predeclared low-rank directional vs high-rank quadratic vs support-free/energy portfolio; optimize global caps for threshold groups and investigate genuine finite-population corrections, independent large deployment/temporal/person splits, actual action advantage, matched cost, external competitors and independent proof/software checks. Do not continue only favorable low-rank binary simulations; real-data expansion unestablished. [Evidence](notes/2026-12-12-frozen-frame-directional.md).
+
+### Feasible-anchor action priorities
+
+Measure actual refit + expansion cost, benchmark larger independent applications, predeclare action margins, include intentionally weak feasible refits and clear reverse-action alternatives, selection based on training only. Investigate shared variance validation and finite-pool known-covariate contrasts/stratification, singular and higher-rank paired remainder, repeated action decisions. Avoid further favorable tiny-stump simulations as substitute for representative deployment. [Evidence](notes/2026-12-12-paired-refit-action.md).

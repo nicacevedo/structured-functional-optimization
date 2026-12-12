@@ -252,3 +252,17 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C148 | Deterministic finite-subset relaxation certifies original finite-population gap without confidence expenditure | Derived; exact at census up to residual quantization, requires distinct row IDs; tested |
 
 [Research note](notes/2026-12-12-shared-finite-audit.md), [scripts and summaries](../experiments/shared_finite_audit_2026_12_12/README.md). No G1 pass or external deployment superiority.
+
+## Feasible-anchor paired action continuation — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C149 | For frozen v0 in V, the action contrast D=Delta_V(r)-G_r(g) equals E[(r-g)^2-(r-v0)^2]+Delta_V(r-v0), both for population and empirical measures | Classical shift identity, exact 200 rational checks; anchor membership essential; independently unreviewed integration |
+| C150 | A feasible refit and paired scalar inference can substantially improve action resolution relative to separate gap/gain bounds | Exploratory 2160 new synthetic audits on 24 fresh models, g=v0+tree fixed for both; 296/540 vs 120/540 favorable n8192; no universal dominance |
+| C151 | Generic block SAA cannot certify action dominance as efficiently on the tested populations | Conditional comparison only: 540 new draws, ordinary/debiased b8–512 and honest grid none resolve; specialized paired 79/135 favorable n8192; float prototypes, no comprehensive literature superiority |
+| C152 | A bounded-second-moment upper validation combined with fixed-direction scalar Bernstein and complement transfer provides finite-pool contrast intervals | Derived classical SRS concentration, explicit per-tail failure allocation, 24 small populations/194 subsets each method; no iid EB transfer |
+| C153 | Exact training threshold-group extrema and verified candidate-leaf values tighten global action caps | Derived and implemented, exact-arithmetic replays; numerical contract and upstream representation verification remain necessary |
+| C154 | Paired variance-sensitive SRS resolves favorable actions in fixed RAND row pools at substantial sampling fractions | 132 draws; 528 replay bundles; 29/60 one-sided and 28/60 joint at 8192, all 4-stump models; six favorable pools, not independent-person or deployment evidence |
+| C155 | Current methods establish general representative external action utility | Not established: 30 actual public holdouts, one individually valid fair-affairs upper after cap refinement, no joint interval resolves a decision; no scored truth, selection and iid assumptions unresolved |
+
+[Theory, evidence and limitations](notes/2026-12-12-paired-refit-action.md). No G1 pass.

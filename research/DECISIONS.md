@@ -79,3 +79,7 @@ Prioritize direct mean and risk-localized empirical projection in small well-sup
 ## 2026-12-12 — Shared direction and finite-pool inference
 
 Retain shared optimizer event, complement-based SRS transfer and deterministic subset upper bound. Do not universally add the corrected quadratic branch: it never improved the four-event shared certificate on 306 low-rank RAND audits. High-rank and near-census oracle-Q tests support conditional use. Next: training-only selection of statistical branches, sharp finite-population concentration, paired refit-versus-expansion inference, independent large deployment workloads. Fixed row pools are not independent-person evidence. [Record](notes/2026-12-12-shared-finite-audit.md).
+
+## 2026-12-12 — Feasible-anchor action inference
+
+Prefer training-frozen feasible-anchor action comparisons when the feasible refit is good and total expansion is v0+new tree. Same original unrestricted comparator and same frozen g across methods. Population and empirical shift identities explain improvement from statistical uncertainty decomposition, not target change. Distinguish upper dominance of expansion, lower dominance of feasible refit, and unresolved. Confidence allocate joint interval separately. SRS scalar contrast use validated second moment and complement or KL, not iid empirical Bernstein. Preserve negative high-rank/32-stump and low-budget evidence; require independent application, actual cost and stronger reverse-action tests. [Record](notes/2026-12-12-paired-refit-action.md).

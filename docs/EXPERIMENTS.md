@@ -40,3 +40,7 @@ Mandatory baselines now include direct residual-energy U, full-refinement condit
 ### Frozen-frame and finite-pool benchmark protocol
 
 [Executed exploration](../research/notes/2026-12-12-frozen-frame-directional.md). Separate actual public holdouts with unknown truth, fresh known synthetic laws, fixed finite remaining row-pool audits with or without replacement, and oracle-geometry dimension diagnostics. Do not treat repeated people or iid replay as deployment. Compare energy, pooled, conditional leverage, direct mean, empirical Bernstein, direct empirical projection, Ustat and charged preconditioning. Report confidence allocations, action truth and no-separation negative controls; individual 95% comparisons do not justify post-hoc min. Component-group timings not end-to-end.
+
+### Action comparison protocol refinement
+
+Freeze feasible v0, total expansion g and training-derived caps before audit. Compare the same D=Delta_V(r)-G_r(g) across methods; g=v0+tree differs from older standalone-tree targets. Charge full confidence for each upper or joint interval; lower >0 certifies feasible refit dominates. Report favorable/unfavorable population action margins, absolute decision rates, unresolved, false certification, exact input contract, label/covariate/training/runtime costs separately. Never count paired replays as new independent draws or public holdout bounds as scored population coverage. [Benchmark](../experiments/paired_refit_2026_12_12/README.md).
