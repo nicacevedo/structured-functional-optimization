@@ -123,3 +123,7 @@ Direct-sum rare-circuit obstruction uses classical moment matching/collision-mix
 ### Higher-order functional estimation and survey sampling
 
 Wu & Yang arXiv:1407.0381, Jiao et al. PMC5786426 and Valiant & Valiant discrete unseen estimation give direct moment-matching / polynomial functional precedents. Bethel (1989) stratified minimum variance, Wright (2020) DOI 10.1016/j.spl.2020.108829 exact bounded allocation, arXiv:2602.12992 model-assisted surrogate stratification: direct sampling-design precedents. Targeted source/abstract review, not exhaustive theorem-level differentiation; candidate contributions are amplified circuit and joint unrestricted action applications. [Record](../research/notes/2026-12-12-higher-order-stratified.md).
+
+### Paper 01 novelty boundary
+
+Ben-Tal & Teboulle (1990), [A geometric property of the least squares solution of linear equations](https://www.sciencedirect.com/science/article/pii/002437959090395S), is explicit weighted basis-average precedent. Kania et al., [Testing Imprecise Hypotheses v2](https://arxiv.org/html/2510.20717v2), Sec. 3.2.3 and Appendix D.2.2 (formulations 40–41 and D.280–282), give constrained moment matching and its polynomial dual with Canonne et al. 2022 precedent. Generic C170–172 methods not novel; tree-circuit-specific rate and boundary treatment require further comparison. Indexed abstract for former and selected primary sections for latter inspected. [Baseline audit](../research/BASELINE_AUDIT_2026_12_12.md).
