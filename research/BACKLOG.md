@@ -103,3 +103,8 @@ Sharp rational-function best approximation and dual moment matching, finite A co
 3. Low-dimensional interface: finite repeated local types, uniform inverse stability, heterogeneous block masses, singular and growing interfaces. Prove or refute candidate general rates; no generic monotonic overlap claim.
 4. Predeclare fixed action margins, both signs, adverse and natural learned dictionaries, independent training/population seeds, strongest information-matched baselines, cost/runtime and failure accounting. No further favorable toy sweeps without discriminating value.
 5. Freeze first paper on unrestricted frozen squared-loss correction, exponential geometry obstruction, localized modulus, restricted rates and overlap example, known-law contrast. Develop manuscript and proof review in parallel; retain constructive action/active/nonquadratic work separately. [Audit](notes/2026-12-12-consolidated-certification-frontier.md). No G1/G2 pass.
+
+
+### Tolerant known-partition follow-up
+
+Review C183 proof with independent reviewer, especially fixed-threshold constant dependence and two-regime mixture contraction, and compare closest fixed-marginal tolerant Pearson chi-square testing. General known-law projection moment-body quadratic upper: test on genuinely overlapping spaces against sign-mixture witnesses, seek variance-aware tolerant analogue or counterexample to quadratic optimality. Joint labeled/unlabeled frontier: explicit experiments charging covariate pilot; avoid assuming oracle geometry. Include C184 as counterexample in theory paper only after independent review. No more generic synthetic sweeps without discriminating target. [Record](notes/2026-12-12-tolerant-known-partition.md).
