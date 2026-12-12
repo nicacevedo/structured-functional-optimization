@@ -96,3 +96,8 @@ Treat higher-order lower/upper as restricted-family advances with classical appr
 ## 2026-12-12 — Consolidation and geometry-versus-signal frontier
 
 Replayed three post-C167 local proof verification packages and reconciled the latest stored higher-order/stratified CSVs. Archived their research notes and new known-geometry result on scoped branch at owner request; raw historical archives and draft manuscript remain separate. Known-law rank upper is worst-case, not instance lower: exact-null single partition has water-fill instance complexity, with unequal-mass counterexample at fixed rank/A. New 54,000-draw synthetic study is exploratory and exposes nonuniform finite-sample constants. Adopt the geometry/signal/acquisition split and independent proof/novelty review gate. No main merge, G1/G2 pass, general deployment or new algorithm claim. [Record](notes/2026-12-12-consolidated-certification-frontier.md).
+
+
+## 2026-12-12 — Tolerant signal complexity
+
+Retain exact-null C180 separately from new C183 fixed positive tolerance, whose budget-dependent metric captures collisions and ordinary signal estimation. Counterexample C184 shows unbounded gap between exact-null at separation b-a and tolerant complexity at same separation. General moment-body quadratic upper is candidate, no matching lower. 48,000 exploratory draws and numerical/exact algebra checks do not establish calibrated practical constants. Closest testing literature differentiation incomplete. Prioritize independent review and known-law overlapping lower/upper theory, not more favorable simulation. [Proof and scope](notes/2026-12-12-tolerant-known-partition.md).
