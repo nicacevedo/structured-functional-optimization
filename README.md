@@ -1,5 +1,7 @@
 # Structured Functional Optimization for Machine Learning
 
+> Current research priority (2026-12-12): validated population geometry and statistical certifiability of frozen unrestricted correction spaces. See the dated integration section below.
+
 Research program, initialized 2026-12-02. Status: exploratory, not a claim of novelty or a software release.
 
 **Mission:** jointly study objective geometry, functional representation, and the cost of discovering and refining that representation. Begin with gradient-boosted trees; generalize only when mathematically justified.
@@ -63,3 +65,9 @@ Further [perspective-equivalence audit](research/theory/PERSPECTIVE_EQUIVALENCE.
 ### Amplification-aware certificate inversion — 2026-12-11 continuation
 
 [Theory and pilot](research/theory/AMPLIFICATION_CERTIFICATE_INVERSION.md), [reproducible comparison](experiments/pointwise_amplification_pilot.py), [81 result records](experiments/pointwise_amplification_pilot.csv). Continuous inversion of uniform residual-moment bounds via scalar bisection and SOCP; alternative explicit pointwise Bernstein certificate requiring only empirical projection energy and a validated amplification bound. Derived null-expectation bounds distinguish conditional-mean null and misspecified comparator null. 54,000 synthetic audit datasets: pointwise method improves on conservative gain Bernstein, but global amplification is often too costly for informative positive-gap bounds; oracle known geometry substantially tighter. Symbolic circuit checks and 24 trained LightGBM geometry diagnostics rerun successfully. No new real-model certification, conic benchmark, independent proof review, or novelty claim.
+
+## Research integration and validated submeasure geometry — 2026-12-12
+
+[Mathematical development](research/theory/VALIDATED_SUBMEASURE_GEOMETRY.md) and [repository-wide audit, evidence and gates](research/notes/2026-12-12-integrated-geometry.md). The immediate theoretical and constructive focus is now the statistical certifiability of a frozen unrestricted correction representation, with explicit representation, optimization, information and certification costs. Preserve the amplification impossibility results; do not assume a favorable unknown population geometry or silently narrow the comparator.
+
+Pilot-frozen leverage weighting on a frequent row span, independent matrix Bernstein validation, debiased quadratic residual inference, and a separately charged discarded-energy allowance yield a finite-sample upper certificate for the original unrestricted gap. Design-only selection avoids spending label confidence across unselected rules. Three exploratory pilots (3000 + 840 + 240 dataset runs, partly overlapping circuit seeds) provide conditional positive evidence on four synthetic trained LightGBM populations and decisive negative evidence on severe rare-circuit cancellation. Frequency-span rules eliminate spectral fallbacks in the follow-up but can still yield vacuous bounds because the relaxation destroys cancellation. All new scripts and aggregate CSVs are included. No established novelty, independent proof review, real-data effectiveness, total-sample optimality or G1 pass.

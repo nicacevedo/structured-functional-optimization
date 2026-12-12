@@ -128,3 +128,18 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C87 | Amplification verification and frozen synthetic LightGBM geometry results reproducible | Rerun in current runtime: 8 exact circuits, 300 finite checks, 24 prefix records with zero numerical discrepancy |
 
 [Theory and comparison](theory/AMPLIFICATION_CERTIFICATE_INVERSION.md). No independent proof/novelty audit, confirmatory study or G1 pass.
+
+## Integrated validated-submeasure geometry — 2026-12-12
+
+| ID | Statement | Evidence/status |
+|---|---|---|
+| C88 | For 0<=alpha<=1, unrestricted population gap <= weighted gap + discarded residual energy; exact relaxation defect identifies loss of cancellation | Derived; elementary risk decomposition, independently unreviewed |
+| C89 | Pilot-frozen frequent-span reference and leverage clipping bound every weighted feature outer product; independent observable spectral sandwich validates retained population geometry without global A | Derived using classical matrix Bernstein; exact membership/numerics assumed |
+| C90 | Independent quadratic residual audit plus lost-energy allowance gives honest unrestricted upper bound with variance localized by q, beta and tr(C^2) | Derived, exploratory implementation; no general sample optimality |
+| C91 | Frequency-span reference eliminates full/soft-clip spectral fallback on tested correlated trained synthetic geometries | Exploratory pilot: 840 runs across 28 configurations, zero frequency spectral fallbacks; four trained synthetic populations, no scalability claim |
+| C92 | Small removed mass guarantees small unrestricted relaxation loss | Refuted: triple8 misspecified null weighted gap ~.994/.986 despite removed mass ~.0063/.0141 in follow-up |
+| C93 | Finite design-only selection spends label confidence once and can improve post-audit multiplicity cost | Derived conditional inference; 240-run exploratory follow-up positive on four trained populations, severe rare-circuit failure |
+| C94 | Matrix task-family upper bound via weighted quadratic U-statistic, plus separately audited unweighted feasible lower bound | Derived extension only; not numerically tested |
+| C95 | New geometry certificate is generally practically superior, total-sample optimal or publication-novel | Not established; validation budgets large, conservative coverage, limited data and comparator comparisons, independent review pending |
+
+[Theory](theory/VALIDATED_SUBMEASURE_GEOMETRY.md), [integration and evidence](notes/2026-12-12-integrated-geometry.md), three new Python/CSV experiment pairs. Keep C65–C87 and earlier negative results unchanged. No G1 pass.
