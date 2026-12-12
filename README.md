@@ -121,3 +121,7 @@ Start with [unified problem and research map](research/PROJECT_SYNTHESIS.md), [c
 ### Tolerant known-partition certification — 2026-12-12
 
 [Theory and evidence](research/notes/2026-12-12-tolerant-known-partition.md), [executed checks](experiments/tolerant_known_partition_2026_12_12/README.md). Derived/unreviewed matching fixed-positive-tolerance instance complexity via budget-dependent weighted water fill; explicit dominant-cell/rare-tail counterexample to replacing exact-null threshold with separation. General known-law projection moment-body quadratic upper only. 63 rational cases, 1,367 grid pairs, 450 numerical mixture checks and 48,000 exploratory draws. No general overlap lower, external deployment, independent review or G1/G2 pass.
+
+### Consolidated research baseline and Paper 01 — 2026-12-12
+
+[Baseline integrity audit and paper scope](research/BASELINE_AUDIT_2026_12_12.md). All C01–186 retained, five local ZIPs pass CRC, recent exact witnesses and 102000 same-seed audit draws replayed. Full historical clean-checkout reproduction remains incomplete. Paper 01 centers on tree-realizable amplification and population certification, not a general boosting algorithm or arbitrary-overlap minimax result. Independent proof and novelty review and paper-specific reproduction are outstanding. No G1/G2 pass.
