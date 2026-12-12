@@ -280,3 +280,15 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C162 | Prediction auxiliary uniformly improves full-pool action certificates | Not supported; midpoint often tighter due to guaranteed residual cap; auxiliary quality and confidence must both be charged |
 
 [Consolidated theory](PROJECT_SYNTHESIS.md); [claim audit](CLAIM_AUDIT_2026_12_12.md); [new evidence](notes/2026-12-12-project-wide-audit.md). Historical claims retained; no G1 pass.
+
+## Higher-order and stratified continuation — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C163 | Fixed m moment matching yields tolerant passive lower Omega_m(k^(m/(m+1)) a A²) for disjoint amplified circuits | Derived/unreviewed, fixed positive a, admissible pL+t R^m<1 and sufficiently large k; 936 rational checks; no uniform m or exact-null extension |
+| C164 | Restricted equal-mass known-block rare-rate family admits polynomial factorial-count upper of order k^(1-1/q)/t for fixed approximating degree q and bounded normalized rate | Classical functional estimation adaptation; exact 72 expectation/variance checks; coefficients, degree and range costs charged; not general matching upper |
+| C165 | Known-pool stratified SRS joint action interval with frozen design and coordinate center | Derived/unreviewed using independent strata, complement Bernstein, fixed direction and midpoint auxiliary; 611 small exact enumerations and 60 census identities; numerical prototype distinct |
+| C166 | Confidence-aware pre-label allocation improves some known-pool decisions at matched label budgets | Exploratory 9600 draws/19200 records, 24 finite action configurations, 50/50 vs34/50 rare favorable n8192; RAND favorable 75/150 vs66/150 n4096; no universal dominance or external deployment |
+| C167 | Centering and aggressive targeting uniformly improve confidence width | Not supported: centered uniform often worse, fixed targeting loses at some budgets; selector pre-label heuristic only |
+
+[Proof and evidence](notes/2026-12-12-higher-order-stratified.md). No G1 pass.

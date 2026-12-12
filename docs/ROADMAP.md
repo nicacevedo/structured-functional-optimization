@@ -159,3 +159,7 @@ G0a: independently review the amplification, localized Hellinger and submeasure 
 ### Consolidated current gate
 
 Read [research synthesis](../research/PROJECT_SYNTHESIS.md) and [claim audit](../research/CLAIM_AUDIT_2026_12_12.md) before further extensions. Highest priority independent theorem/code review and confirmatory independent workloads with charged full costs, both action signs, conventional feasible-action/SAA comparators and regime-matched external methods. Theory: close dimension-amplification gap; distinguish passive, known geometry, and active full-pool labels; investigate honest allocation and high-rank/singular joint bounds. Park unsupported universal optimization speedup and generic portfolios. No G1 pass.
+
+### Higher-order / fixed design gate
+
+[New results](../research/notes/2026-12-12-higher-order-stratified.md) justify best-polynomial/dual-measure characterization of the rational circuit functional, explicit degree/range constants, exact-null and label-only obstructions. For full-pool acquisition, compare strong survey/model-assisted designs, validate sparse matrix/range computations, challenge weak centers and rare actions, then extend to actual sequential policies with valid confidence. Independent review and representative application/cost benchmarks remain highest gates. No G1 pass.

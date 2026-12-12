@@ -119,3 +119,7 @@ Mak, Morton & Wood (1999), DOI 10.1016/S0167-6377(98)00054-6, common-random-numb
 ### Project synthesis: additional closest-work scope
 
 Direct-sum rare-circuit obstruction uses classical moment matching/collision-mixture testing, not a new generic lower-bound technique. Full-known-covariate finite-pool difference estimation has direct precedents in model-assisted survey sampling (GREG/difference estimators), prediction-powered inference and paired optimality-gap inference. Compare their targets, design assumptions and confidence guarantees before claiming novelty; proposed integration is joint quadratic restricted value and paired action remainder with known geometry. [Proof and scope](../research/notes/2026-12-12-project-wide-audit.md).
+
+### Higher-order functional estimation and survey sampling
+
+Wu & Yang arXiv:1407.0381, Jiao et al. PMC5786426 and Valiant & Valiant discrete unseen estimation give direct moment-matching / polynomial functional precedents. Bethel (1989) stratified minimum variance, Wright (2020) DOI 10.1016/j.spl.2020.108829 exact bounded allocation, arXiv:2602.12992 model-assisted surrogate stratification: direct sampling-design precedents. Targeted source/abstract review, not exhaustive theorem-level differentiation; candidate contributions are amplified circuit and joint unrestricted action applications. [Record](../research/notes/2026-12-12-higher-order-stratified.md).

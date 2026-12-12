@@ -1,0 +1,3 @@
+# Reproduction
+
+Run moment_match.py, polynomial_upper.py, stratified.py, exact_stratified.py with numpy, pandas, scipy, sympy, statsmodels, lightgbm; single BLAS thread recommended. The learned-model recipe imports prior project_audit/deps/benchmark.py, dependencies and exact_known_pool.py; these are included in the archive in project_audit/. For repository use, reconstruct dependencies from previous project_audit and paired_refit, frozen_frame, numerical_deployment experiment directories (see previous manifests). The raw stratified CSV is in the archive; compact summaries, exact checks, source and note in Git. See RESEARCH_NOTE.md for assumptions, results and limitations.

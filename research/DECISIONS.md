@@ -87,3 +87,7 @@ Prefer training-frozen feasible-anchor action comparisons when the feasible refi
 ## 2026-12-12 — Consolidated scope and new audit gate
 
 Use PROJECT_SYNTHESIS.md as the entry point. Keep empirical optimization, population restricted value, representation increment, feasible anchor and action contrast separate. Archive checks are record-level reconciliation, not independent reproduction. Direct-sum lower bound strengthens a passive family only. Full-covariate finite-pool joint action inference is a separate information regime; do not compare its decision rate to earlier partial-covariate audits as a matched improvement. Prioritize independent proof/code review, external workloads, predeclared costs and stronger comparators, then sharpen joint statistical complexity. [Audit](notes/2026-12-12-project-wide-audit.md).
+
+## 2026-12-12 — Fixed-order information and fixed sampling designs
+
+Treat higher-order lower/upper as restricted-family advances with classical approximation precedents; no arbitrary m limit at fixed amplification. Use pre-label allocation including uniform fallback and geometry/range proxy, not action-only variance as universal design. Do not credit coordinate centering as an established improvement. Maintain exact stratified reference separately from SVD benchmark. [Record](notes/2026-12-12-higher-order-stratified.md).

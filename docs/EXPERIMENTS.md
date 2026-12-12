@@ -48,3 +48,7 @@ Freeze feasible v0, total expansion g and training-derived caps before audit. Co
 ### Project-wide evidence ledger and full-covariate audit protocol
 
 [Evidence audit](../research/CLAIM_AUDIT_2026_12_12.md) reconciles stored coverage flags and counts in selected archived schemas, excludes duplicate checkpoint shards, retains negative controls. Do not aggregate heterogeneous rows as iid evidence or claim every truth was recomputed. Full-covariate finite-pool action benchmarks charge all pool covariates and freeze model, expansion, feasible anchor and auxiliary before uniform distinct-ID label acquisition; midpoint and predictive auxiliary comparisons at matched information. Report joint and marginal intervals separately. [Reproduction](../experiments/project_audit_2026_12_12/README.md).
+
+### Fixed stratified acquisition benchmark
+
+Freeze full-pool geometry, actions, partition, allocation and confidence center before label acquisition. Independent uniform distinct-row samples within each stratum; estimator weights must match declared design. Compare uniform SRS, proportionate, targeted and pre-label selector at identical full-pool and label budget; no paired label set across different designs. Center variants reuse draws. Report cost of geometry and design, finite-pool target, both decision signs and rare-action support; no representative deployment inference. [Evidence](../research/notes/2026-12-12-higher-order-stratified.md).

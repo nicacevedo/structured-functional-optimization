@@ -90,3 +90,7 @@ Measure actual refit + expansion cost, benchmark larger independent applications
 ### Post-synthesis priorities
 
 1. Independent proof/novelty and verified arithmetic contract audit; reconstruct earlier missing raw records and complete link audit. 2. Predeclare external action and stopping tests, acquisition plus compute cost, useful margin, reverse alternatives, strongest competitors. 3. Dimension/amplification upper/lower gap, active versus passive information and honest adaptive label design. 4. Joint full-pool action refinements and high-rank/singular regimes with explicit geometry cost. See [synthesis](PROJECT_SYNTHESIS.md) and [audit](CLAIM_AUDIT_2026_12_12.md).
+
+### Higher-order / stratified priorities
+
+Sharp rational-function best approximation and dual moment matching, finite A constants, exact-null vs tolerant regimes; label-only known geometry obstructions; validated generalized spectral proxy and allocation optimizing actual confidence bound; covariate cost, external workloads, classical survey baselines; sequential design only after proof. [Continuation](notes/2026-12-12-higher-order-stratified.md).

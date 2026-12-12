@@ -79,3 +79,7 @@ For v0 in V, D=Delta_V(r)-G_r(g)=E Z+Delta_V(r-v0), Z=(r-g)^2-(r-v0)^2. Same exa
 ### Consolidated functional value and direct-sum / full-pool action theory
 
 [Unified scope](../research/PROJECT_SYNTHESIS.md) distinguishes loss normalization, information regimes, comparator containment and action decisions. [Proof note](../research/notes/2026-12-12-project-wide-audit.md) gives a collision-mixture lower bound Omega(sqrt(k)(A+a A^2)) on disjoint rare-circuit blocks, and joint finite-pool action inference with full covariates, a frozen auxiliary and two fixed-direction concentration events. Exact projection anchor eliminates midpoint auxiliary cross variance proxy; deterministic census exact. Derived/unreviewed, not universal minimax or active-label result.
+
+### Higher-order direct-sum and stratified action bounds
+
+[Derivations](../research/notes/2026-12-12-higher-order-stratified.md): m matched rare-rate moments cancel all within-block laws for at most m visits; total TV bounded by C_m t^(m+1) binom(N,m+1)/k^m, t=1/(a A²), under explicit positivity/amplification constraints. Factorial-count U-stat estimates power moments; overlap variance gives restricted polynomial upper. Known-pool stratified SRS uses C=sum W_j² min(n_j,N_j-n_j)/n_j² E_j ww', independent strata and max W_j/n_j range. Fixed coordinate center controls joint action fluctuation with three total events for interval. Not sequential adaptation or arbitrary unknown geometry.

@@ -1,0 +1,40 @@
+{
+  "parent": "91e1fd0401082c5a4610d3fe9978d96278d3573c",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "statsmodels": "0.14.6",
+    "lightgbm": "4.6.0"
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sha256": {
+    "active_audit/polynomial_upper.py": "9b8a771da58eccbce281e7ab6c0e9dcf519935baf6dd3f09cb067676ba32c042",
+    "active_audit/README.md": "05ce97602d23d27d82e643d57275fdba8d2f717b639c23b8eb72d1da7acba40e",
+    "active_audit/populations.csv": "d48dd8f221d73a4b001a37d2b0e199f95c059d4388085006486c03b5a62597a9",
+    "active_audit/moment_match.csv": "cb893bc5d448b3b447248948beb5b09c6201d573446f48297176c8ccd3f3f627",
+    "active_audit/stratified.py": "39a075f87798be73d3d47378292274c84550726df663b6a6b468287dcd0c4c70",
+    "active_audit/stratified_raw.csv": "7ab5d60b240fb1e64e160d0fc7f78edd9365a1d5744261a9d8327dd83ef0eaef",
+    "active_audit/exact_stratified.py": "65de406ae0d19930fd90b085de8e8d80deb4c7b84e1b1243e2f3709210530d39",
+    "active_audit/exact_stratified_checks.csv": "a4b001fda5687f079e7572bb0a2b276a93f67445b595d0a1bb3708173191869f",
+    "active_audit/moment_match.py": "dfe7e10ddbefa6b3b899e97321e41b0fe4f2f6c11e77517511da6473568f59f8",
+    "active_audit/polynomial_upper_checks.csv": "3e2acf9bc771fa5a311989bf21a06fdee3293a388f0338c69fbb1141e1599675",
+    "active_audit/stratified_summary.csv": "329ad4e3849a9775c2e3b8fcd1d4a075ebf2690ccf599348ec2a489131dcbe03",
+    "active_audit/RESEARCH_NOTE.md": "d0b9cf8a10a36438287ffea7d1ef4c992d7604ced1ed5e5eaeaee74764e54210",
+    "project_audit/exact_known_pool.py": "a5a6d18fd417e22ceabbe7390acb357cea7a05035d184770f7895dfc6c236bf0",
+    "project_audit/deps/benchmark.py": "0e7065815d073f63f0f4d8d5f5841d6f37702ede2c981150a030676693f763da",
+    "project_audit/deps/dependencies/factorized.py": "ab80d7f05d8176aff7b5fc7a07842c6916de1d37dc99f85ad819e031a74fb284",
+    "project_audit/deps/dependencies/verified_pooled.py": "e65507abad3295ea6ccb93e4fac14341ec14f15da73a9975e959cbdc58614110",
+    "project_audit/deps/dependencies/frozen_frame.py": "be528e7079c8561809c0e95249adc7585a899f7c1a1353214d59d1cf8bc65db7",
+    "project_audit/deps/dependencies/shared.py": "7a1bcc5ca23f3b1a647c870bb4661338d2415f341244d1641c5c6f2250669295",
+    "project_audit/deps/dependencies/deployment_benchmark.py": "6affaa0d3fcf7c34debaba7e6cad685d57f50e351d33c695ce11c51c2f83c625"
+  },
+  "counts": {
+    "moment_match": 936,
+    "polynomial_checks": 72,
+    "stratified_draws": 9600,
+    "stratified_records": 19200,
+    "exact_stratified_subsets": 611
+  }
+}
