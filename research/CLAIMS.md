@@ -240,3 +240,15 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C143 | Current new methods establish representative external deployment or positive real-data expansion superiority | Not established; UCI download failed, RAND candidate gains below true refit gaps; actual holdouts reused and iid assumptions unverified |
 
 [Detailed evidence and proofs](notes/2026-12-12-frozen-frame-directional.md). Exploratory; no G1 pass.
+
+## Shared-confidence and finite-population continuation — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C144 | Coordinate mean and empirical projection upper bounds share the same fixed population-optimal direction and one moment event | Derived, tested; four-event simultaneous certificate; no free selection over other frames |
+| C145 | Complement-based scalar concentration and deterministic geometry bounds improve fixed finite-pool inference at large sampling fractions | Derived classical SRS argument; 306 exploratory RAND audits; no new independent-person inference |
+| C146 | Corrected pair statistic is exactly unbiased for finite-population squared mean; linear and degenerate variance factors explicit | Classical finite-population decomposition; 200 exhaustive checks, 7,748 states; independent review pending |
+| C147 | Adding corrected quadratic branch improves low-rank finite-pool portfolio | Not supported: never beat four-event shared in 306 audits; confidence cost material. 8,000 oracle-Q simulations support conditional high-rank/near-census usefulness |
+| C148 | Deterministic finite-subset relaxation certifies original finite-population gap without confidence expenditure | Derived; exact at census up to residual quantization, requires distinct row IDs; tested |
+
+[Research note](notes/2026-12-12-shared-finite-audit.md), [scripts and summaries](../experiments/shared_finite_audit_2026_12_12/README.md). No G1 pass or external deployment superiority.

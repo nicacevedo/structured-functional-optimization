@@ -75,3 +75,7 @@ Promote integer/rational upper-operator verification as a reference correctness 
 ## 2026-12-12 — Directional fixed-frame inference and finite-pool stopping
 
 Prioritize direct mean and risk-localized empirical projection in small well-supported training-frozen frames. Integer norm cap and spectral verifier preserve comparator. Stronger empirical projection often matches/beats mean; high-dimensional identity experiment favors quadratic debiasing, so retain support-free/energy/refinement and Ustat options. Real holdout gain limited to reused fair-affairs configurations; RAND row-pool audit explicitly finite-population with scalar MGF without-replacement proof, not independent-person deployment. No candidate expansion superiority. Require predeclared confidence-controlled selection, representative independent datasets and charged costs. [Record](notes/2026-12-12-frozen-frame-directional.md).
+
+## 2026-12-12 — Shared direction and finite-pool inference
+
+Retain shared optimizer event, complement-based SRS transfer and deterministic subset upper bound. Do not universally add the corrected quadratic branch: it never improved the four-event shared certificate on 306 low-rank RAND audits. High-rank and near-census oracle-Q tests support conditional use. Next: training-only selection of statistical branches, sharp finite-population concentration, paired refit-versus-expansion inference, independent large deployment workloads. Fixed row pools are not independent-person evidence. [Record](notes/2026-12-12-shared-finite-audit.md).

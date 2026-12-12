@@ -1,0 +1,34 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "libraries": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "lightgbm": "4.6.0",
+    "statsmodels": "0.14.6"
+  },
+  "audit_count": 306,
+  "dimension_count": 8000,
+  "verification_count": 200,
+  "sha256": {
+    "summarize.py": "8503d9abb0a37beed548fc86dbf66bd987dc7829295d97b98fd3ed77d632cfe5",
+    "dimension_summary.csv": "d772674a1f2cd9c6cd7e06928374dad93a437fc40c4922f31eebb96c28a2764b",
+    "experiment.py": "3a51834d687dfebbe86c0db2ccb73d0433c8c119bea813a04def001c79479b10",
+    "README.md": "775e5a2820d9d9d8cb7df33dbe74101bafd4dd68381d32c3a9bbf0ece95713a5",
+    "finite.csv": "c1ecc3aff9818aee2ecd99ad92c1ad7dc1c3dba73a011bdf3d5eda95443ae734",
+    "RESEARCH_NOTE.md": "63094a70e0f292cf63baad784e1ef1bae2ae324d2631152c269d886b4f87bbf2",
+    "finite_summary.csv": "dd3b42434f8b43cf4cb70c396db54fb850d4d868923a9b6f035dfae0c14e4737",
+    "verification.csv": "335d000295565358663b1870707b751f63979cc0ac0bed3754cc03d0c5f65716",
+    "shared.py": "7a1bcc5ca23f3b1a647c870bb4661338d2415f341244d1641c5c6f2250669295",
+    "dimension.csv": "03bb3199747c4a03e698c556d0fa4ffbb5847ca019f19e4d465d2d6521d97936",
+    "dependencies/deployment_benchmark.py": "6affaa0d3fcf7c34debaba7e6cad685d57f50e351d33c695ce11c51c2f83c625",
+    "dependencies/leverage_transfer.py": "0b4acefe5e454231ec88b1a8da9809230040838dfd02b06dd170883fed645926",
+    "dependencies/benchmark.py": "16673c8a793f46d898f8bba0d3b0b10af20cba13fd8e388361a96789b4bd11f5",
+    "dependencies/factorized.py": "ab80d7f05d8176aff7b5fc7a07842c6916de1d37dc99f85ad819e031a74fb284",
+    "dependencies/verified_pooled.py": "e65507abad3295ea6ccb93e4fac14341ec14f15da73a9975e959cbdc58614110",
+    "dependencies/frozen_frame.py": "be528e7079c8561809c0e95249adc7585a899f7c1a1353214d59d1cf8bc65db7",
+    "dependencies/action_audit.py": "2ccf654990ff8bbd0c157516216fe6a0559ad6c032d015c8c63d6d56c88fe6ae"
+  }
+}
