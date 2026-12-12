@@ -93,3 +93,15 @@ The [stable moment approximation notes](../research/theory/STABLE_MOMENT_APPROXI
 
 ### Overlapping ensemble certification — 2026-12-05
 [New theory](../research/theory/TRANSPORTED_ENSEMBLE_CERTIFICATES.md) replaces common-hierarchy composition with transferable support-function witnesses and small coordinatewise optimizations, geometry-based refresh conditions, and linear pricing-state composition when available. [Results](../research/notes/2026-12-05-overlapping-certification.md) establish conditional average audit speed advantage on implicit shallow-tree comparator and actual LightGBM/refit candidates. Direct training histogram cache mathematically exact but mostly redundant vs simple radius-only update; no generic training speedup. Broader bounded low-order graph comparators avoid atomic mass but can saturate statistically. Focus on comparator expressiveness, cost and honest usefulness; theorem-level novelty and independent validation gates remain open.
+
+## 2026-12-11 — Statistical geometry of frozen corrections (immediate research focus)
+
+See [formalization](../research/theory/POPULATION_GAP_GEOMETRY.md). The agreed redirection places statistically efficient population-gap inference before standalone computational caching. Preserve earlier gates and evidence; do not treat this as a new established paper.
+
+G0a: squared loss, frozen incumbent and declared affine correction span, independent audit, bounded residuals; distinguish exact-null from tolerant confidence and labeled/unlabeled/active budgets. Known-geometry quadratic inference is an established benchmark, not novelty.
+
+G0b: two-tree incidence space, forest/cycle decomposition and effective resistance. Derived rare-cycle Omega(d^2) passive total-sample obstruction with matching family upper procedure; exact-null variant Omega(d) only. Review proofs and nearest literature at theorem level. Bounded predictions are a separate target; characterize when rare-cycle obstruction disappears. No full minimax characterization yet.
+
+G0c: evaluate directional geometry and actual boosting representations. Measure maximum implied correction, support, cycle structure, leverage, rare-edge sensitivity, and geometry sample requirements on independent covariates. Compare robust bounded correction, independent Gram, higher-order inference, original log certificate, direct refinement and conditional lower-envelope baselines at matched target and confidence. Current lower-envelope pilot is conservative; park standalone optimization unless a substantially sharper mass/spectral method emerges.
+
+G1 candidate: differentiated upper/lower statistical characterization indexed by meaningful tree geometry, or an honest useful certificate for realistic overlapping spaces that survives strong statistical baselines and charged total cost. Simultaneous model paths and computational reuse are supporting directions only; do not compare different comparator scopes as the same quantity. No publication or production work until proof review, novelty audit and practical evidence.
