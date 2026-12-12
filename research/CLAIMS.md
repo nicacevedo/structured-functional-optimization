@@ -112,3 +112,5 @@ C57 — A certified support witness and coordinate maxima bound changing statist
 | C79 | New upper methods deliver practical width advantage on actual boosting models | Open; no certification benchmark this increment |
 
 [Theory](theory/INTERPOLATION_AMPLIFICATION.md), [symbolic checks](../experiments/amplification_verification.py), [trained geometry diagnostic](../experiments/frozen_tree_geometry_pilot.py), [raw results](../experiments/frozen_tree_geometry_pilot.csv). No G1 pass or established original publication result.
+
+C80 — A validated all-cell leverage bound and full support rank permit deterministic inversion of a bounded functional gap certificate into an unrestricted one; no inflation when U_R<=R^2/K. Derived elementary scaling result, proof review and practical geometry cost pending. See Section 9 of [amplification theory](theory/INTERPOLATION_AMPLIFICATION.md).
