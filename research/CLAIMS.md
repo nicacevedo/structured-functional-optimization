@@ -96,3 +96,19 @@ C57 — A certified support witness and coordinate maxima bound changing statist
 | C70 | Universal known-geometry sublinear total-sample resolution under arbitrary unknown overlap weights | Refuted by C65 under unrestricted corrections; not a refutation of bounded-comparator or active-sampling methods |
 
 [Theory and limits](theory/POPULATION_GAP_GEOMETRY.md); [verification](../experiments/rare_cycle_verification.py); [pilot data](../experiments/conditional_cycle_pilot.csv). No independent human review, complete novelty audit, or real-model evidence. Do not upgrade to publication claim.
+
+## Interpolation amplification — 2026-12-11 continuation
+
+| ID | Statement | Status |
+|---|---|---|
+| C71 | Worst-case weighted fitted supnorm equals maximum basis interpolation row-sum A; bounded extension exists on deficient supports | Derived classical weighted-projection/volume-sampling result; 300 numerical checks, prior art explicit |
+| C72 | General circuit lower bound Omega(A+a A^2) for normalized 0<=a<=1/4,b=1/2, fixed confidence and arbitrary passive distribution class permitting circuit support | Derived; no independent proof or novelty review |
+| C73 | Three categorical partition spaces admit rank d=3k circuit A=5*2^(k-1)-3, exponential passive total-sample obstruction | Derived, exact symbolic checks through d=72; circuit combinatorics has substantial prior art |
+| C74 | Localized Hellinger inequality q<=(sqrt(a)+2h)sqrt(q)+Ah(sqrt(a)+h); matching geometric separation Theta(1/(A+a A^2)) | Derived; pairwise separation, not full composite minimax characterization |
+| C75 | Honest finite-sample upper O(s(A+a A^2)) via fractional counts and convex small-gap reference distribution | Derived; conservative existence result, numerical solver untested |
+| C76 | Uniform residual-moment certificate reduces upper to O(d(A+a A^2) log(2+d(A+a A^2))) for fixed confidence | Derived via classical Bernstein and covering; exact/validated optimization assumed; no numerical coverage test |
+| C77 | Worst-case three-tree unrestricted passive certification exponential 2^{Theta(d)} at fixed separated tolerances and confidence, known finite support | Derived combined lower/upper; not sharp exponent or typical behavior |
+| C78 | Large worst-case amplification implies actual optimal corrective predictions are large in trained models | Not supported: 24 benign synthetic LightGBM prefixes with sampled basis A up to 158.58 but actual max correction/M <=.369 |
+| C79 | New upper methods deliver practical width advantage on actual boosting models | Open; no certification benchmark this increment |
+
+[Theory](theory/INTERPOLATION_AMPLIFICATION.md), [symbolic checks](../experiments/amplification_verification.py), [trained geometry diagnostic](../experiments/frozen_tree_geometry_pilot.py), [raw results](../experiments/frozen_tree_geometry_pilot.csv). No G1 pass or established original publication result.
