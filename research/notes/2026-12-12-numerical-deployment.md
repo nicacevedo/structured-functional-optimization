@@ -62,3 +62,9 @@ Aggregate: 11,748 simulated/replay audit runs (360+180+2400+7200+8+1600), plus 6
 3. Retain simple energy/refinement and fixed/full pooled baselines; exact arithmetic does not automatically make statistical inference tighter. Singleton-energy hybrid conditional proof valid, empirical benefit mixed. Full reference if needed, block relaxation only if memory forces it, no data-driven minimum without confidence allocation. Include previous strongest pooled transfer/cap, modern explained-variance and SAA/EL competitors on their applicable submodels, confirmatory 1000+ repetitions per predeclared principal case. No independent proof/novelty audit, no strong external competitor replication, no runtime superiority. Original branch theory unchanged; claims C122+ added. No G1 pass.
 
 Full raw archive SHA-256: `fb43cb9c3a3347d7369148be6c60aae4e45c22162cbe7479af5a7e888e6fc345`.
+
+## 4. Reporting correction (continuation)
+
+The original summary helper populated `median_seconds` with the group size when no raw `seconds` field existed. This affected the interaction summary and by-case tables. These entries are now blank (missing); no interaction runtime was recorded. All other columns and inferential results are unchanged. The original archive is retained; the corrected archive contains the same raw records and regenerated summaries. No new audits are counted.
+
+Corrected archive SHA-256: `4a31a892bb5940dbfd465041962b1b12bb58c826e77ab302e81c3bfaa4b16d71`.

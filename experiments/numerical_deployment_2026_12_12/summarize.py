@@ -6,7 +6,7 @@ P=Path(__file__).parent
 def combine(pattern):return pd.concat([pd.read_csv(f) for f in sorted(P.glob(pattern))],ignore_index=True)
 def agg(x,keys):
     x=x.copy();x['covered']=np.where(x.true_gap.notna(),x.U+1e-10>=x.true_gap,np.nan);x['width']=x.U-x.true_gap;x['useful025']=x.U<=.025;x['useful05']=x.U<=.05;x['useful01']=x.U<=.01;x['relative10']=np.where(x.risk.notna(),x.U<=.1*x.risk,np.nan) if 'risk' in x else np.nan
-    return x.groupby(keys,dropna=False).agg(reps=('U','size'),median_U=('U','median'),median_width=('width','median'),coverage=('covered','mean'),useful025=('useful025','mean'),useful05=('useful05','mean'),useful01=('useful01','mean'),relative10_oracle=('relative10','mean'),median_seconds=('seconds','median') if 'seconds' in x else ('U','size')).reset_index()
+    return x.groupby(keys,dropna=False).agg(reps=('U','size'),median_U=('U','median'),median_width=('width','median'),coverage=('covered','mean'),useful025=('useful025','mean'),useful05=('useful05','mean'),useful01=('useful01','mean'),relative10_oracle=('relative10','mean'),median_seconds=('seconds','median') if 'seconds' in x else ('U',lambda u: np.nan)).reset_index()
 def main():
     S=combine('synth_[0-9]*.csv');SP=combine('synthpop_[0-9]*.csv');P0=combine('public_[0-9]*.csv');PP=combine('publicpop_[0-9]*.csv');I=pd.read_csv(P/'interaction_raw.csv');D=combine('deep_leaf_stress_[0-9]*.csv');E=pd.read_csv(P/'adverse_verified_raw.csv');A=pd.concat([pd.read_csv(P/'action_raw.csv'),pd.read_csv(P/'action_allocation_raw.csv')]);PA=pd.read_csv(P/'public_action_onepass.csv');
     # Checkpoint files have disjoint case IDs, except intentionally repeated method rows.

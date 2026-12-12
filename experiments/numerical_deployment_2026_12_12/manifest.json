@@ -20,7 +20,7 @@
   "public_portfolio_records": 30,
   "sha256": {
     "README.md": "20742ce5c702c4627cf1dec2c0dac4c09938e963b494e605a9b6a1904d7ed2e9",
-    "RESEARCH_NOTE.md": "5bc2368d7ea32e42df13ac2428d0ea5474f8ba44460eaf0c24f022c77e77b103",
+    "RESEARCH_NOTE.md": "1a55e89be44980eb5b989a59dc23fcc4968230f0e14e94da36b5085d1fd14a3b",
     "action_allocation_populations.csv": "d65bf9fc4a0df4e7cfac773fba8e78048c226b54c2b02fdd28e9dc8ff9e7707d",
     "action_allocation_raw.csv": "3d9f7b65e57d6817b4a8700a8c4ce6f94dcde78d755570c931a016a9e668c793",
     "action_audit.py": "2ccf654990ff8bbd0c157516216fe6a0559ad6c032d015c8c63d6d56c88fe6ae",
@@ -36,10 +36,10 @@
     "deep_summary.csv": "c95e4b0b3b111e86549ebd40fca1120d420aeefdb677b58ebd31987094007b4d",
     "deployment_benchmark.py": "6affaa0d3fcf7c34debaba7e6cad685d57f50e351d33c695ce11c51c2f83c625",
     "end_to_end_stress.py": "010e2187d9968064c4280b7c40a8258e89f5cbb35ac7178935f80cacd8fbf734",
-    "interaction_by_case.csv": "ae2f1c619ee63f3399c84586ff9ea23ab53ef9ec914e8734b2063046f5f6a670",
+    "interaction_by_case.csv": "048f57645cc506607a5efcdf9044c62d7647e11ef1088ee5c28ad00dbaecc266",
     "interaction_populations.csv": "3abd794a1493d7a3f946abc1ab2b5380ffa3861c2150c125293d08a3d712b455",
     "interaction_raw.csv": "27cbe0c216ec6df9b4581ff39ecdc33c340ee9b1b56e6266229aab7b7c3c8759",
-    "interaction_summary.csv": "007729babea9cf35246bba5ceb5bc284d8001c350d0c9f059a5dcbb5abc30e4a",
+    "interaction_summary.csv": "91f65fa7ada84e7fcd8e0635e9ba8d34ddbbc450718ee9520e8ac1b942ca799a",
     "numerical_operator_stress.csv": "319fc4940bc34fe04cb2ec4c390694b683f891ded07cfbc771f9101984b07b40",
     "numerical_probability_stress.csv": "e85233361b03cba3ec37160c69a302d8c50e3c56c4929485e9ca2e3ced5928fc",
     "numerical_repair_stress.csv": "9fd78968150de0cc54280308bab8406df045a9cd8d6a335360f38cb0051bdb84",
@@ -61,7 +61,7 @@
     "publicpop_36_45.csv": "7978e90ee9405ae670ebdf5650d3ec8e350af12fac6df286146cfb12bd257cb4",
     "repair_stress.py": "7d31908e08338cd31a3060e952b40af22ce22a9fe455f7b4411061ca34714794",
     "structured_misspecification.py": "74f9b7156e52f96f4ba39d7c2f2ae94d5ff8be958e2052a1ab245dd1accc48c3",
-    "summarize.py": "f0152298607ca652bdd8816e0c26f63abaa9a88236deb3cecc8a441de3798a97",
+    "summarize.py": "f157ad6d2e2e418b598279112465131235041e1e07f0767046c8a11963281a58",
     "synth_0_3.csv": "f948210c922b6c7c8cc86e196bc899273190da97fccdaaf77b02cab95ddca2e5",
     "synth_15_18.csv": "234335a0a82b5f8c9be1b2270c51ae706e26c60cbed539ce05d4e31435bc782a",
     "synth_18_27.csv": "e10811fcf9e0c6424f101209e5277f989475b148b7ee9ba4899d1a5078e272e3",
@@ -76,5 +76,6 @@
     "synthpop_27_36.csv": "0d77d3a6a497dece145065cb32507fd10a6c5fe5065c48979aa3fae45288c197",
     "synthpop_3_18.csv": "63656cb47dc92739687ff758af01a4d59251f1cc9093b2bd2d7b4cbba509cb4d",
     "verified_pooled.py": "e65507abad3295ea6ccb93e4fac14341ec14f15da73a9975e959cbdc58614110"
-  }
+  },
+  "reporting_correction": "Missing runtime entries are blank, not sample counts; no new audit runs."
 }
