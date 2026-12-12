@@ -163,3 +163,7 @@ Read [research synthesis](../research/PROJECT_SYNTHESIS.md) and [claim audit](..
 ### Higher-order / fixed design gate
 
 [New results](../research/notes/2026-12-12-higher-order-stratified.md) justify best-polynomial/dual-measure characterization of the rational circuit functional, explicit degree/range constants, exact-null and label-only obstructions. For full-pool acquisition, compare strong survey/model-assisted designs, validate sparse matrix/range computations, challenge weak centers and rare actions, then extend to actual sequential policies with valid confidence. Independent review and representative application/cost benchmarks remain highest gates. No G1 pass.
+
+### Publication baseline — 2026-12-12
+
+[Consolidation audit](../research/BASELINE_AUDIT_2026_12_12.md): start Paper 01 on frozen squared-loss population gap, explicit amplified three-partition geometry, localized separation and constructive reference certificate, known-Gram contrast. Restricted moment/overlap supplements conditional on independent proof review and exact-artifact availability. Known-partition C179–186 and practical action/acquisition remain separate research tracks. All C01–186 retained. Full clean-checkout replay, independent theorem/novelty review and paper-specific reproducibility required before submission. No G1/G2 pass.
