@@ -1,0 +1,3 @@
+# Factorized verification and leverage transfer
+
+See [research note](../../research/notes/2026-12-12-factorized-leverage.md). Core source and five compact summaries are committed. The complete standalone archive `factorized_leverage_benchmark.zip` contains the executed benchmark scripts, prior dependencies, all raw records, full research note, and manifest; SHA-256 `a5624908c3c22971897e5b68861f4c0f89136c3b541fe9130315aaaede02aaf1`. Bulk upload was blocked; other benchmark scripts and raw records remain in that archive, not Git. To import core source in Git, put sibling `numerical_deployment_2026_12_12` on PYTHONPATH. All results exploratory; no production or external deployment claim.
