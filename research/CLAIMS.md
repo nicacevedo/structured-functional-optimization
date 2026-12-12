@@ -81,3 +81,18 @@ C51 — One shared anchor + paired statistical comparisons yields simultaneous p
 
 ## Overlapping ensembles — 2026-12-05
 C57 — A certified support witness and coordinate maxima bound changing statistical objectives across overlapping model structures: derived classical weak Fenchel duality, numerical checks. C58 — Strongly concave bounded log objective yields quadratic transport inflation bound and geometric path reference-count bound under stated assumptions: derived, independent review pending. C59 — Adaptive witness cache reduces exact pricing calls and total audit time in declared implicit depth-two family: exploratory verified 1424 tolerance-matched queries, 76.6% fewer prices, median 1.23x, 10/12 wins. C60 — Signed mixtures of linear sufficient-statistic oracle states retain exact pricing; squared-loss refit state additive: derived and checked; little extra runtime gain in initial pilots vs simple methods. C61 — Bounded low-order interaction subspace supplies support-annihilator projection witness: classical span geometry, conditional empirical evidence; broad span/large radius can be trivial. C62 — Universal or unrestricted GBT statistical certification/training speedup: not established. [Theory](theory/TRANSPORTED_ENSEMBLE_CERTIFICATES.md), [evidence](notes/2026-12-05-overlapping-certification.md).
+
+## Population-gap geometry — 2026-12-11
+
+| ID | Statement | Status |
+|---|---|---|
+| C63 | Fixed-design optimization optimism and known-geometry projection-kernel debiasing differ from population unknown-geometry inference | Established/classical algebra; see new formalization and earlier C43 |
+| C64 | Two-tree additive span is a weighted incidence space; forest refinement exact; cycle rank measures excess | Derived classical graph projection identity |
+| C65 | Tolerant unrestricted two-tree population-gap certification can require Omega(d^2) passive observations even with bounded deterministic residuals, known support and known conditional means | Derived two-point lower bound, checked closed form; novelty and proof review pending |
+| C66 | Matching Theta(d^2) within the rare-cycle one-parameter family, not full class; exact-null variant gives Omega(d) lower bound | Derived, exact binomial power for tolerant variant |
+| C67 | Edge insertion sensitivity and global/localized TV stability in two-tree spaces | Derived classical rank-one update and cut argument; insertion numerically checked |
+| C68 | Conditional quadratic estimator under validated lower-reference weights is unbiased for reference gap and has localized rank-dependent variance under misspecification | Derived; 500 exact conditional moment checks; independent proof review pending |
+| C69 | Lower-envelope certificate useful across realistic overlaps | Not established; 12,000 null pilot datasets show severe mass-penalty conservatism |
+| C70 | Universal known-geometry sublinear total-sample resolution under arbitrary unknown overlap weights | Refuted by C65 under unrestricted corrections; not a refutation of bounded-comparator or active-sampling methods |
+
+[Theory and limits](theory/POPULATION_GAP_GEOMETRY.md); [verification](../experiments/rare_cycle_verification.py); [pilot data](../experiments/conditional_cycle_pilot.csv). No independent human review, complete novelty audit, or real-model evidence. Do not upgrade to publication claim.
