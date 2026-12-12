@@ -292,3 +292,26 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C167 | Centering and aggressive targeting uniformly improve confidence width | Not supported: centered uniform often worse, fixed targeting loses at some budgets; selector pre-label heuristic only |
 
 [Proof and evidence](notes/2026-12-12-higher-order-stratified.md). No G1 pass.
+
+
+## Consolidated moment geometry and known-geometry frontier — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C168 | Reciprocal minimax approximation formula applied to circuit gap | Classical approximation; derived integration; fixed interval and degree |
+| C169 | Five matching passive restricted-family exponents | Derived/unreviewed; exact rational witnesses, finite and limiting cases, known conditional laws and equal block masses |
+| C170 | Compact moment-set separation gives polynomial upper and strictly feasible moment matching gives lower | Derived/unreviewed; boundary caveat addressed in C172 |
+| C171 | Constrained polynomial separator resolves B=4 and 256, completing seven tested ranges | Derived/unreviewed; exact continuous inequalities and strict witnesses |
+| C172 | Fixed-parameter restricted decision-degree characterization including threshold boundaries | Derived/unreviewed; local prior tilt, bounded posterior contraction; not uniform at moving boundaries |
+| C173 | First-order transition for limiting disjoint reciprocal model at B=5 | Derived/unreviewed; finite-A transition differs |
+| C174 | Conditional block oracle gives Theta_B(A²) cost in specified family | Derived/unreviewed; stronger access than ordinary labels, rejection costs not hidden |
+| C175 | Shared-cell three-partition construction, exact coupled gap and global amplification | Derived/unreviewed; 60 exact weighted-projection comparisons |
+| C176 | Fixed-parameter shared-cell moment-degree characterization | Derived/unreviewed; compactness, monotone influence condition; not general overlap theorem |
+| C177 | Restricted shared-vs-disjoint rate reversal at A=637 and B=5.25; limiting overlap phase transition | Derived/unreviewed; different ranks and population classes, not same-rank theorem |
+| C178 | Low-dimensional interface reduction | Classical Woodbury identity; general statistical complexity is open |
+| C179 | Known exact Gram: distinct-pair variance <=4Q/n+2d/[n(n-1)], rank-worst-case fixed-tolerance Theta(sqrt d) | Classical U-stat adaptation, derived/unreviewed; worst case over rank-d spaces/laws, no universal instance lower |
+| C180 | Known partition exact-null label requirement Theta(1/||q*||_2), q*_i=min(p_i,lambda), sum q*=b | Derived/unreviewed; exact bounded-residual upper and binary sign-mixture lower; 48 exact cases, 11343 grid comparisons, 288 mixture checks; not tolerant or arbitrary span |
+| C181 | Independent approximate Gram sandwich transfers known-geometry inference when eta<(b-a)/(a+b) | Classical matrix concentration/metric transfer; charge pilot rank, confidence and leverage cost |
+| C182 | Three local proof-verification entry points rerun; 54,000 new exploratory known-partition draws | Verified execution, not independent proof or universal coverage; 216 aggregate rows, errors at finite sample multipliers heterogeneous |
+
+[Consolidated proof/evidence](notes/2026-12-12-consolidated-certification-frontier.md); [restricted minimax](notes/2026-12-12-restricted-minimax.md), [moment geometry](notes/2026-12-12-moment-geometry.md), [overlapping circuits](notes/2026-12-12-overlapping-circuits.md). No G1/G2 pass. 
