@@ -182,3 +182,18 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C113 | Conditional exponential refinement uniformly dominates Cantelli | Not established; no observed increases on tested draws, but no general uniform ordering; pooled selector changes with tail rule |
 
 [Research record](notes/2026-12-12-literature-consistency.md), [scripts, summaries and manifest](../experiments/consistency_literature_2026_12_12/README.md). All exploratory. No G1 pass.
+
+## Support-free pooled inference and conditional variance — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C114 | Size-biased binomial inversion gives simultaneous lower cell probabilities for arbitrary countable support, without support cardinality | Derived; 103519 threshold checks and 24000 occupancy simulations; closest large-alphabet literature audit pending |
+| C115 | Ordinary CP at eta/M or eta/observed-support-size on observed cells is automatically a valid simultaneous lower envelope | Refuted: analytic repeated-cell counterexample gives .98924 failure at eta=.01; does not itself imply final gap undercoverage |
+| C116 | Support-free pooled joint certificate needs only observed evaluation rows, unobserved cells handled by design transfer | Derived; 1080 new audits, comparable width to known-support CP in tested dictionaries; finite-sample intermediate geometry failures observed |
+| C117 | Single one-sided KL design event supports affine localized transfer integrated into PSD joint operator | Derived; mixed width results, helps conditional null but hurts severe cancellation; count-only proxy not uniformly good |
+| C118 | Overlapping exact dependency ridge operator lower-bounds population defect even with redundant columns | Derived, 500 algebra checks and 420 exploratory audits; full reference generally tighter, targeted allocation marginal benefit |
+| C119 | Two-source within-cell control-variate quadratic estimator unbiased, conditional variance bounded by 4 beta J + 4 F^2 | Derived, 200 exact conditional configurations; pilot 1200 audits, no universal gain over exponential |
+| C120 | Aggregate fixed-population-direction variance validation avoids per-cell confidence multiplicity | Derived using pair averaging and scalar concentration; replay of 1200 audits, modest conditional benefits, no universal dominance |
+| C121 | Exact observed-row integer pivots remove redundancy without global support enumeration | Verified 90 artificially redundant dictionary trials; weighted projection remains float64, no rigorous numerical implementation or runtime scaling claim |
+
+[Research record](notes/2026-12-12-support-free-pooled.md), [scripts, summaries and manifest](../experiments/support_free_pooled_2026_12_12/README.md). 2700 new audits, 16740 method records (replay not independent), all exploratory. No G1 pass.

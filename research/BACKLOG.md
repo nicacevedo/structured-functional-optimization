@@ -70,3 +70,7 @@ Prioritize a preregistered matched-budget benchmark with genuine high-noise/canc
 ### Next closest-work gates — 2026-12-12
 
 Prioritize independent proof and nearest-theorem audit of joint conditional consistency and split-averaged tails; known-geometry model-free control-variate and properly specified Gaussian/CHIVE benchmarks; strongest applicable SAA/empirical likelihood methods; realistic natural high-noise independent ensembles; joint geometry-mass confidence and blockwise consistency only where measured defect warrants; numerical safe containment and charged runtime. [Record](notes/2026-12-12-literature-consistency.md). No broader engineering until meaningful advantage survives these baselines.
+
+### Support-free pooled next discriminating experiments — 2026-12-12
+
+Prioritize omitted residual signal vs mass (singleton/occupancy/collisions), support-free joint confidence and exact observed raw leaf basis, residual-informed transfer vs Hoeffding with charged confidence, sparse exact overlapping defect with wall-clock/memory comparison, and variance-sensitive exponential inference for genuinely predictive independent auxiliary models. Mandatory natural residual defect distributions and held-out data, confirmatory power/calibration, external method replication and independent proof/novelty review. [Record](notes/2026-12-12-support-free-pooled.md).
