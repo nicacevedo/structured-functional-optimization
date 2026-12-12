@@ -114,3 +114,17 @@ C57 — A certified support witness and coordinate maxima bound changing statist
 [Theory](theory/INTERPOLATION_AMPLIFICATION.md), [symbolic checks](../experiments/amplification_verification.py), [trained geometry diagnostic](../experiments/frozen_tree_geometry_pilot.py), [raw results](../experiments/frozen_tree_geometry_pilot.csv). No G1 pass or established original publication result.
 
 C80 — A validated all-cell leverage bound and full support rank permit deterministic inversion of a bounded functional gap certificate into an unrestricted one; no inflation when U_R<=R^2/K. Derived elementary scaling result, proof review and practical geometry cost pending. See Section 9 of [amplification theory](theory/INTERPOLATION_AMPLIFICATION.md).
+
+## Amplification-aware certificate inversion — 2026-12-11 continuation
+
+| ID | Statement | Status |
+|---|---|---|
+| C81 | Minimum-gap reference in finite-support Hellinger region yields continuous honest upper certificate; block medians give logarithmic confidence overhead | Derived classical concentration and preceding localized modulus; conic implementation untested |
+| C82 | Continuous rank-moment certificate via monotone SOCP inversion achieves O((A+aA^2)[d log(2+A+aA^2)+log(1/eta)]) at fixed separated thresholds | Derived; uses prior rank-test structure, exact or validated numerical upper solution required |
+| C83 | Explicit pointwise Bernstein upper bound uses empirical projection energy and validated A, without population geometry inversion | Derived and tested on 54,000 synthetic datasets |
+| C84 | At conditional-mean null E T<=d/n, and at comparator-optimal null E T<=(1+A)d/n via rank-robust leave-one-out identity | Derived, independent proof review pending; bounds not tight in general |
+| C85 | Validated support leverage permits replacing global amplitude by sqrt(K Delta) in pointwise confidence inversion | Derived; geometry cost and experimental utility open |
+| C86 | Global-A pointwise certificate routinely informative for small positive gaps | Negative pilot: none of three tested positive-gap configurations at n=65536 certified <=.25 |
+| C87 | Amplification verification and frozen synthetic LightGBM geometry results reproducible | Rerun in current runtime: 8 exact circuits, 300 finite checks, 24 prefix records with zero numerical discrepancy |
+
+[Theory and comparison](theory/AMPLIFICATION_CERTIFICATE_INVERSION.md). No independent proof/novelty audit, confirmatory study or G1 pass.
