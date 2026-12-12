@@ -47,3 +47,7 @@ Squared-loss submeasure inequality: for 0<=alpha<=1, Delta_P<=Delta_alpha+E[(1-a
 ### Separate curvature and residual moment weights
 
 [Split-weight theorem](../research/theory/SPLIT_WEIGHT_CERTIFICATES.md) extends the submeasure bound. For 0<=alpha<=b<=1, b=1 at alpha=1 and b^2<=kappa^2 alpha, original unrestricted gap <= c_b'G_alpha^+ c_b+E[(1-b)^2/(1-alpha) r^2] (zero ratio at alpha=b=1). Square-root b has kappa=1 and smaller pointwise loss than same-weight alpha; no uniform total-width dominance. Geometry confidence is shared across b, final label inference conditional on independent selection. Derived, independently unreviewed.
+
+### Fixed-frame scalar spectral validation and relaxation hierarchy
+
+[Derivation](../research/notes/2026-12-12-geometry-validation-benchmark.md): with independent pilot-fixed frame and 0<=alpha zz'<=LI, sample min eigenvalue <= empirical Rayleigh quotient along fixed population min eigenvector, and sample max >= counterpart at max eigenvector. Monotone scalar bounded-mean KL inversion gives ell I<=D<=u I with probability >=1-eta; no explicit log(d) confidence factor, but dimension affects cap and variance. Matrix sandwich can be tighter anisotropically. Also Delta_V<=Delta_ref<=E[r²]; exact refinement defect is projection energy in W orthogonal to V. Apply confidence budgets for adaptive min/escalation. Numerical equilibration necessary but not sufficient for rank-safe inference.

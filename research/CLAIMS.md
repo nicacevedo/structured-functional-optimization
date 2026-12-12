@@ -154,3 +154,17 @@ C80 — A validated all-cell leverage bound and full support rank permit determi
 | C99 | Split weights or pilot-label selection uniformly improve practical performance | Not established; unfavorable variance and split costs, four synthetic trained-model dictionaries, 30 replicates/configuration |
 
 [Theory and pilot](theory/SPLIT_WEIGHT_CERTIFICATES.md). Keep earlier negative results. No G1 pass.
+
+## Broad geometry-validation benchmark — 2026-12-12
+
+| ID | Statement | Status |
+|---|---|---|
+| C100 | Independent fixed-frame scalar Rayleigh extremum KL inversion yields a valid population spectral sandwich with no explicit dimension log term | Derived classical scalar concentration/variational argument; 420,000 validation draws, max failure .00205 at eta=.015; independent review pending |
+| C101 | Scalar validation reduces matrix-sandwich fallbacks at moderate unlabeled budgets | Exploratory positive; 13,600 main audits, no universal width ordering |
+| C102 | Validated geometry generally outperforms simple upper relaxations on trained models | Refuted as a universal claim by current low-noise pilot: residual-energy and direct refinement strong baselines |
+| C103 | Large refinement relaxation defect makes faithful geometry potentially valuable in learned tree dictionaries | Conditional synthetic evidence: engineered cancellation on trained uniform/diabetes dictionaries, 1200 targeted stress audits; substantial unlabeled cost; not natural residual or external deployment evidence |
+| C104 | More unlabeled pilot observations uniformly improve certificate | Refuted in tested allocation policy; 9200 audits, tradeoff between frame and validation, clipping cap and span |
+| C105 | Joint-confidence portfolio combining energy, refinement and selected geometry is valid | Derived union-bound construction, 1500 evaluations (1200 reused stress +300 new); width cost material |
+| C106 | Existing float64 rank decisions are invariant under equivalent rescaling | Refuted in 500 scaling stress cases; column equilibration repairs diagonal-scaling example, no generic numerical guarantee |
+
+[Evidence, scripts, manifest](../experiments/geometry_validation_2026_12_12/README.md). All exploratory. No G1 pass.
