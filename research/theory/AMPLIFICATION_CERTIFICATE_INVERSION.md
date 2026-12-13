@@ -14,7 +14,7 @@ For 0<=a<b<=1, g=b-sqrt(ab), H=min(g/[2(2sqrt(b)+A sqrt(a))],sqrt(g/(2A))) suffi
 
 The preceding note section 8 already contains a rank-based SOCP threshold decision. Here is a fixed-accuracy version and continuous inversion. For 0<x<=1, choose epsilon=x^2/4 and an epsilon-net of the supnorm unit ball of V of size <=(1+8/x^2)^d. If n >= 2/x^2 [d log(1+8/x^2)+log(4/eta)], two-sided Bernstein for r u and u^2 gives on every net point u:
 |m_n(u)-m_P(u)| <= x ||u||_P+x^2/3; | ||u||_n-||u||_P | <=2x.
-Here m_Q(v)=E_Q rv, norm_Q^2=E_Q v^2. Variance bounds ||u||_P^2 for both, centered ranges <=2 and <=1, respectively. Squared-norm Bernstein bound x||u||_P+x^2/6 implies norm deviation <=2x by expanding squares; apply triangle inequality for net extension. On an event of probability >=1-eta, uniformly for all v,
+Here m_Q(v)=E_Q rv, norm_Q^2=E_Q v^2. Use the uncentered one-sided Bernstein MGF bound for each signed tail: if X<=b, E exp(t(X-EX)) <= exp(E[X^2]*(exp(tb)-1-tb)/b^2) for t>=0. For r u and its negative use b=1; for u^2 and its negative use b=1. Uncentered second moments are <=||u||_P^2. The displayed constants use this bound, not a centered-range Bernstein inequality. Squared-norm Bernstein bound x||u||_P+x^2/6 implies norm deviation <=2x by expanding squares; apply triangle inequality for net extension. On an event of probability >=1-eta, uniformly for all v,
 |m_n(v)-m_P(v)|<=x||v||_P+2x^2||v||_infty,
 | ||v||_n-||v||_P |<=3x||v||_infty.
 For instance moment extension cost <=(x+2)epsilon; norm cost <=2epsilon; scale by homogeneity.
@@ -31,7 +31,7 @@ If true q<=a then L<=sqrt(a) on event, hence U<=b whenever 2x sqrt(b)+6Ax sqrt(a
 
 ## 3. Simple pointwise upper certificate
 
-Let T=P_n[r v_n]=P_n[v_n^2] be empirical least-squares projection energy, nonnegative, <=1; use pseudoinverse if rank deficient. q=Delta_P. Choose fixed population-optimal v* with ||v*||_infty<=A. Put x=sqrt(2 log(2/delta)/n). Two one-sided Bernstein inequalities give P_n(rv*) >= q-x sqrt(q)-A x^2/3 and ||v*||_n <= sqrt(q)+A x. For the second, P_n(v*^2)<=q+A x sqrt(q)+A^2 x^2/6. Empirical projection implies P_n(rv*)<=sqrt(T)||v*||_n. Hence
+Let T=P_n[r v_n]=P_n[v_n^2] be empirical least-squares projection energy, nonnegative, <=1; use pseudoinverse if rank deficient. q=Delta_P. Choose fixed population-optimal v* with ||v*||_infty<=A. Put x=sqrt(2 log(2/delta)/n). Two one-sided uncentered Bernstein inequalities (apply the preceding MGF to -rv* with cap A and v*^2 with cap A^2) give P_n(rv*) >= q-x sqrt(q)-A x^2/3 and ||v*||_n <= sqrt(q)+A x. For the second, P_n(v*^2)<=q+A x sqrt(q)+A^2 x^2/6. Empirical projection implies P_n(rv*)<=sqrt(T)||v*||_n. Hence
 q <= (sqrt(T)+x)sqrt(q)+A x sqrt(T)+A x^2/3.
 Return U_direct=min(1,((sqrt(T)+x+sqrt((sqrt(T)+x)^2+4 A x(sqrt(T)+x/3)))/2)^2). Coverage >=1-delta, arbitrary misspecification, no population geometry inversion. Does not debias T. No model/path simultaneous guarantee without separate control. Validated bound R on actual population optimum can replace A. If population leverage K=esssup b'G^+b is validated, |v*(X)|<=sqrt(Kq) a.s., so same proof with actual range gives q<= [sqrt(T)(1+sqrt(K)x)+x+sqrt(K)x^2/3]^2 (q=0 trivial). Use min with A bound only with joint confidence; actual fixed range concentration allows union with geometry validation event, independence unnecessary. This leverage version not benchmarked. All-cell leverage needed for bounded-comparator conversion in prior note section 9; positive-support leverage enough here.
 
